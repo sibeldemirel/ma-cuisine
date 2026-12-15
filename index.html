@@ -123,8 +123,8 @@ select.field option{background:#18202b}
     <div class="chips" id="sugg"></div>
     <p class="hint">Sel, poivre, huile et eau sont considérés comme toujours dispo.</p>
     <label class="lbl" for="avoid" style="margin-top:18px">Je ne mange pas</label>
-    <input class="field" id="avoid" style="width:100%" placeholder="ex : porc, champignons">
-    <p class="hint">Les recettes qui en contiennent sont masquées partout.</p>
+    <input class="field" id="avoid" style="width:100%" placeholder="ex : porc, jambon, champignons">
+    <p class="hint">Les recettes qui en contiennent sont masquées partout. « porc » exclut aussi le jambon, les lardons, le bacon, le chorizo, les saucisses et la charcuterie de porc.</p>
   </div>
   <div class="blk">
     <h2 id="matchTitle">Recettes possibles</h2>
@@ -336,7 +336,7 @@ let BASE=[],dbState='load';
 
 /* ---------- état ---------- */
 const K='ma-cuisine-v1';
-const S={pantry:[],avoid:'porc, petits pois',cart:{},manual:[],done:{},custom:[],hide:true,chat:[]};
+const S={pantry:[],avoid:'porc, jambon, petits pois',cart:{},manual:[],done:{},custom:[],hide:true,chat:[]};
 try{const v=JSON.parse(localStorage.getItem(K));if(v)Object.assign(S,v)}catch(e){}
 let ref=null,dbOk=false,saveT=0,aiTemp=[];
 const save=()=>{try{localStorage.setItem(K,JSON.stringify(S))}catch(e){}
@@ -345,7 +345,10 @@ const hydr=r=>toR(r.id,r.n,r.c,r.t,r.p,(r.ing||[]).map(x=>mk(x.q,x.u,x.n)),r.s||
 const customs=()=>S.custom.map(hydr);
 const all=()=>[...BASE,...customs()];
 const byId=id=>all().find(r=>r.id===id)||aiTemp.find(r=>r.id===id);
-const avoidW=()=>S.avoid.split(/[,;]/).map(W).filter(w=>w.length);
+// « porc » exclut aussi toute la charcuterie de porc
+const FAM={porc:['jambon','lardon','bacon','chorizo','saucisse','saucisson','pancetta','guanciale','coppa','rillette','andouille','andouillette','boudin','knacki','speck','salami','mortadelle','rosette','cervelas','lard','poitrine fumee']};
+const avoidList=()=>{const l=S.avoid.split(/[,;]/).map(s=>s.trim()).filter(Boolean);const out=[...l];for(const t of l){const f=FAM[W(t).join(' ')];if(f)out.push(...f)}return out};
+const avoidW=()=>avoidList().map(W).filter(w=>w.length);
 const ok=r=>{const a=avoidW();return!r.ing.some(x=>a.some(w=>w.every(y=>x.w.includes(y))))};
 const pW=()=>S.pantry.map(W);
 const has=(x,pw)=>x.st||pw.some(p=>match(p,x.w));
@@ -543,7 +546,7 @@ function context(){
   const cart=Object.entries(S.cart).map(([id,p])=>{const r=byId(id);return r?r.n+' ('+id+', '+p+' pers.)':''}).filter(Boolean);
   return 'ÉTAT ACTUEL DE L\'APPLI\n'+
   'Frigo : '+(S.pantry.join(', ')||'vide')+' (+ sel, poivre, huile, eau toujours dispo)\n'+
-  'Ne mange pas : '+(S.avoid||'rien')+'\n'+
+  'Ne mange pas : '+(avoidList().join(', ')||'rien')+'\n'+
   'Liste de courses : '+(cart.join(' ; ')||'aucune recette')+(S.manual.length?' ; articles : '+S.manual.map(m=>m.t).join(', '):'')+'\n'+
   'La base contient '+all().filter(ok).length+' recettes. Les 40 plus proches du frigo (id : nom, type, durée, % des ingrédients déjà au frigo) :\n'+
   rec.map(o=>o.r.id+' : '+o.r.n+', '+o.r.c+', '+o.r.t+' min, '+o.f.pct+' %').join('\n');
