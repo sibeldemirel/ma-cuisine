@@ -37,7 +37,7 @@ Le moteur du téléphone utilise la bibliothèque WebLLM, chargée depuis esm.ru
 
 ## La base de recettes
 
-Les 133 recettes sont dans `recipes.json`, dans le dépôt lui-même : aucune API externe. Chaque recette a son nom, sa catégorie (Plat, Entrée, Soupe ou Dessert), son temps, son nombre de personnes, sa liste d'ingrédients et ses étapes :
+Les 151 recettes sont dans `recipes.json`, dans le dépôt lui-même : aucune API externe. Chaque recette a son nom, sa catégorie (Plat, Entrée, Soupe, Sauce ou Dessert), son temps, son nombre de personnes, sa liste d'ingrédients et ses étapes :
 
 ```json
 {"nom":"Pâtes au pesto","categorie":"Plat","minutes":15,"personnes":4,

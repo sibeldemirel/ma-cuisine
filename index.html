@@ -128,7 +128,7 @@ select.field option{background:#18202b}
   </div>
   <div class="blk">
     <h2 id="matchTitle">Recettes possibles</h2>
-    <p class="hint" style="margin:-4px 0 12px">Le % indique la part des ingrédients que tu as déjà. Les recettes où il manque un ingrédient principal (viande, légume, féculent…) passent après celles où il ne manque qu'une épice ou un condiment.</p>
+    <p class="hint" style="margin:-4px 0 12px">Le % indique la part des ingrédients que tu as déjà. Les recettes où il manque un ingrédient principal (viande, légume, féculent…) passent après celles où il ne manque qu'une épice ou un condiment. Les sauces sont dans l'onglet Recettes.</p>
     <div class="list" id="matches"></div>
   </div>
 </section>
@@ -146,7 +146,7 @@ select.field option{background:#18202b}
     <form id="newR" class="nform">
       <label class="lbl" for="nN">Nom</label><input class="field" id="nN" required placeholder="ex : Gratin de courgettes">
       <div class="g3">
-        <div><label class="lbl" for="nC">Type</label><select class="field" id="nC"><option>Plat</option><option>Entrée</option><option>Soupe</option><option>Dessert</option></select></div>
+        <div><label class="lbl" for="nC">Type</label><select class="field" id="nC"><option>Plat</option><option>Entrée</option><option>Soupe</option><option>Sauce</option><option>Dessert</option></select></div>
         <div><label class="lbl" for="nT">Minutes</label><input class="field" id="nT" type="number" min="1" value="30" inputmode="numeric"></div>
         <div><label class="lbl" for="nP">Personnes</label><input class="field" id="nP" type="number" min="1" value="4" inputmode="numeric"></div>
       </div>
@@ -168,9 +168,9 @@ select.field option{background:#18202b}
 </section>
 
 <style>
-.cats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:16px 0 20px}
-.cat{min-height:96px;border:1px solid var(--line);border-radius:20px;background:var(--glass);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;font-weight:600;font-size:13px;color:var(--ink);padding:10px 4px}
-.cat i{width:40px;height:40px;border-radius:50%;display:grid;place-items:center;background:radial-gradient(circle,rgb(255 110 50/.55),rgb(255 90 31/.12) 70%);color:#ffb38a}
+.cats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin:16px 0 20px}
+.cat{min-height:84px;border:1px solid var(--line);border-radius:20px;background:var(--glass);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;font-weight:600;font-size:12px;color:var(--ink);padding:8px 2px;text-align:center;line-height:1.2}
+.cat i{width:36px;height:36px;border-radius:50%;display:grid;place-items:center;background:radial-gradient(circle,rgb(255 110 50/.55),rgb(255 90 31/.12) 70%);color:#ffb38a}
 .cat i svg{width:20px;height:20px}
 .cat[aria-pressed=true]{border-color:var(--red);box-shadow:0 0 20px rgb(255 90 31/.3);background:linear-gradient(160deg,rgb(255 110 50/.25),var(--glass))}
 .cat[aria-pressed=true] i{background:var(--grad);color:#fff;box-shadow:var(--glow)}
@@ -311,7 +311,7 @@ const INGS=[
 ['champignon',0,'#b08968'],['oignon',0,'#e9d8a6',.5],['oignon rouge',0,'#9d4e7a',.5],['ail',0,'#efe6d6',.3],['échalote',0,'#c08497',.5],['tomate',0,'#e63946'],['courgette',0,'#5a9a3e'],['aubergine',0,'#5e3a6e'],['poivron',0,'#d62828'],['carotte',0,'#f77f00'],['pomme de terre',0,'#d4a373'],['patate douce',0,'#d2691e'],['potiron',0,'#f4a259'],['épinard',0,'#2d6a4f'],['citron',0,'#f6e05e',.5],['haricot vert',0,'#4c9a2a'],['salade',0,'#7cb342'],['avocat',0,'#6a994e'],['concombre',0,'#90be6d'],['navet',0,'#e8d5e0'],['chou-fleur',0,'#f2efe4'],['brocoli',0,'#386641'],['poireau',0,'#a7c957'],['gingembre',0,'#d9a441',.3],['persil',0,'#40916c',.3],['basilic',0,'#2f9e44',.3],['coriandre',0,'#55a630',.3],['menthe',0,'#3fa34d',.3],['aneth',0,'#6a994e',.3],['ciboulette',0,'#4f772d',.3],['thym',0,'#6b8e23',.3],['laurier',0,'#557a46',.3],['origan',0,'#6b8e23',.3],['pomme',0,'#c1121f'],['banane',0,'#ffd60a'],['orange',0,'#ff9f1c'],['fraise',0,'#e63946'],['framboise',0,'#c9184a'],['cerise',0,'#9d0208'],
 ['poulet',1,'#f4c7a1'],['dinde',1,'#f0c9a8'],['bœuf',1,'#8b2c2c'],['bœuf haché',1,'#9d2b2b'],['steak',1,'#8b2c2c'],['veau',1,'#e6b8a2'],['saumon',1,'#fa8072'],['saumon fumé',1,'#ff8c69'],['cabillaud',1,'#f1e9e0'],['crevette',1,'#ff8c69'],
 ['œuf',2,'#ffd166'],['crème fraîche',2,'#fff3e0'],['lait',2,'#f4f1ea'],['beurre',2,'#ffe08a',.5],['parmesan',2,'#f2d492',.5],['gruyère râpé',2,'#f5c35b'],['mozzarella',2,'#fdfcf5'],['cheddar',2,'#f4a300'],['chèvre',2,'#f7f3e9'],['feta',2,'#f1f1e6'],['ricotta',2,'#fbfaf5'],['mascarpone',2,'#fdf6e3'],['fromage frais',2,'#fbf8f0'],['yaourt nature',2,'#eef0f2'],
-['pâtes',3,'#f2c66d'],['feuilles de lasagne',3,'#f2cc8f'],['riz',3,'#f3eee0'],['semoule',3,'#f2dc9b'],['quinoa',3,'#e9d8a6'],['nouilles',3,'#f0d080'],['gnocchi',3,'#f3e1b6'],['lentilles corail',3,'#e76f51'],['lentilles vertes',3,'#6b705c'],['haricots rouges',3,'#8b1e2d'],['haricots blancs',3,'#efe9dc'],['pois chiches',3,'#d9b26f'],['maïs',3,'#f9c74f'],['thon',3,'#c99a7c'],['lait de coco',3,'#f5efe6'],['pulpe de tomate',3,'#c1121f'],['concentré de tomate',3,'#a4161a',.3],['farine',3,'#f3efe6',.5],['sucre',3,'#faf7f0',.5],['chocolat noir',3,'#4a2c2a'],['cacao',3,'#5c3d2e',.3],['levure chimique',3,'#e8e2d0',.3],['vanille',3,'#3d2b1f',.3],['gélatine',3,'#f5f5f5',.3],['bouillon',3,'#d4a017',.3],['curry',3,'#e9b000',.3],['cumin',3,'#a0522d',.3],['paprika',3,'#c0392b',.3],['curcuma',3,'#e9a400',.3],['ras el hanout',3,'#b5562c',.3],['cannelle',3,'#a0522d',.3],['noix de muscade',3,'#8b5a2b',.3],['herbes de Provence',3,'#6b8e23',.3],['olives',3,'#2b2b2b'],['olives noires',3,'#2b2b2b'],['moutarde',3,'#e0b000',.3],['mayonnaise',3,'#fff1b8',.3],['ketchup',3,'#c1121f',.3],['sauce soja',3,'#3b2314',.3],['vinaigre',3,'#b5651d',.3],['miel',3,'#e09f3e',.5],['pesto',3,'#4f772d'],['tahini',3,'#d6c3a0'],['sésame',3,'#e9dcc9',.3],['cacahuète',3,'#c08552'],['noix',3,'#8b6f47'],['amande',3,'#c8a27a'],['flocons d\'avoine',3,'#e6d5b8'],['biscuits',3,'#e0b97a'],['café',3,'#4b2e1f'],['chapelure',3,'#d4a373',.5],['vin blanc',3,'#f1e3a0',.5],['vin rouge',3,'#6a040f'],['tortilla',3,'#e8d3a9'],
+['pâtes',3,'#f2c66d'],['feuilles de lasagne',3,'#f2cc8f'],['riz',3,'#f3eee0'],['semoule',3,'#f2dc9b'],['quinoa',3,'#e9d8a6'],['nouilles',3,'#f0d080'],['gnocchi',3,'#f3e1b6'],['lentilles corail',3,'#e76f51'],['lentilles vertes',3,'#6b705c'],['haricots rouges',3,'#8b1e2d'],['haricots blancs',3,'#efe9dc'],['pois chiches',3,'#d9b26f'],['maïs',3,'#f9c74f'],['thon',3,'#c99a7c'],['lait de coco',3,'#f5efe6'],['pulpe de tomate',3,'#c1121f'],['concentré de tomate',3,'#a4161a',.3],['farine',3,'#f3efe6',.5],['sucre',3,'#faf7f0',.5],['chocolat noir',3,'#4a2c2a'],['cacao',3,'#5c3d2e',.3],['levure chimique',3,'#e8e2d0',.3],['vanille',3,'#3d2b1f',.3],['gélatine',3,'#f5f5f5',.3],['bouillon',3,'#d4a017',.3],['curry',3,'#e9b000',.3],['cumin',3,'#a0522d',.3],['paprika',3,'#c0392b',.3],['curcuma',3,'#e9a400',.3],['ras el hanout',3,'#b5562c',.3],['cannelle',3,'#a0522d',.3],['noix de muscade',3,'#8b5a2b',.3],['herbes de Provence',3,'#6b8e23',.3],['olives',3,'#2b2b2b'],['olives noires',3,'#2b2b2b'],['moutarde',3,'#e0b000',.3],['mayonnaise',3,'#fff1b8',.3],['ketchup',3,'#c1121f',.3],['sauce soja',3,'#3b2314',.3],['vinaigre',3,'#b5651d',.3],['miel',3,'#e09f3e',.5],['pesto',3,'#4f772d'],['tahini',3,'#d6c3a0'],['sésame',3,'#e9dcc9',.3],['cacahuète',3,'#c08552'],['noix',3,'#8b6f47'],['amande',3,'#c8a27a'],['flocons d\'avoine',3,'#e6d5b8'],['biscuits',3,'#e0b97a'],['café',3,'#4b2e1f'],['chapelure',3,'#d4a373',.5],['vin blanc',3,'#f1e3a0',.5],['vin rouge',3,'#6a040f'],['tortilla',3,'#e8d3a9'],['pignons de pin',3,'#efe0b9'],['cornichon',3,'#6a7d3a',.5],['câpres',3,'#5b6b2f',.3],['fécule de maïs',3,'#f7f3ea',.3],['beurre de cacahuète',3,'#b07a46'],
 ['pâte brisée',4,'#e6c79c'],['pâte feuilletée',4,'#e9c46a'],['pâte à pizza',4,'#e9c46a'],['pain de mie',4,'#f3e1c0'],['pain',4,'#d4a15f'],['baguette',4,'#d4a15f']];
 const STOP=new Set(['de','d','du','des','la','le','les','l','a','à','au','aux','en','boite','pave','blanc','gousse','sachet','pot','morceau','cuisse','filet','escalope','dos','tranche','feuille']);
 const ADJ=new Set(['fume','rouge','vert','verte','frai','fraiche','nature','rape','noir','noire','arborio','basmati','cerise','complet','grec','liquide','epaisse','surgele','sec','moulu','poudre','entiere','arborio','corail','hache','hachee','pulpe','jaune','blanche','entier','demi','ecreme','frais']);
@@ -383,23 +383,25 @@ function rFrigo(){
   const pw=pW();
   $('#sugg').innerHTML=SUG.filter(s=>!pw.some(p=>p.join()===W(s).join())).slice(0,10).map(s=>`<button class="chip sug" data-sug="${esc(s)}">+ ${esc(s)}</button>`).join('');
   if(document.activeElement!==$('#avoid'))$('#avoid').value=S.avoid;
-  const res=all().filter(ok).map(r=>({r,f:fitInfo(r)})).filter(o=>o.f.main>0).sort(bestOrder);
+  const res=all().filter(ok).filter(r=>r.c!=='Sauce').map(r=>({r,f:fitInfo(r)})).filter(o=>o.f.main>0).sort(bestOrder);
   if(dbState!=='ok'){$('#matchTitle').textContent='Recettes possibles';$('#matches').innerHTML=`<div class="empty">${dbState==='err'?'Impossible de charger la base de recettes. Vérifie ta connexion puis recharge l\'appli.':'Chargement des recettes…'}</div>`;return}
   $('#matchTitle').textContent=S.pantry.length?`${res.length} recette${res.length>1?'s':''} possible${res.length>1?'s':''}`:'Recettes possibles';
   $('#matches').innerHTML=!S.pantry.length?'<div class="empty">Ajoute quelques ingrédients ci-dessus, les recettes les plus faisables s\'affichent ici.</div>':res.length?res.slice(0,30).map(o=>card(o.r,o.f.html)).join(''):'<div class="empty">Aucune recette ne correspond encore. Ajoute d\'autres ingrédients ou ajoute tes propres recettes.</div>';
 }
 const IC={tout:'<rect x="4" y="4" width="7" height="7" rx="2"/><rect x="13" y="4" width="7" height="7" rx="2"/><rect x="4" y="13" width="7" height="7" rx="2"/><rect x="13" y="13" width="7" height="7" rx="2"/>',
   Plat:'<path d="M3 11h18v2a7 7 0 0 1-7 7h-4a7 7 0 0 1-7-7z"/><path d="M8 7c0-2 2-2 2-4M13 7c0-2 2-2 2-4"/>',
-  entree:'<path d="M3 12h18a9 9 0 0 1-18 0z"/><path d="M7 8a5 5 0 0 1 10 0"/>',
+  'Entrée':'<path d="M12 21c-5 0-8-4-8-9 4 0 8 3 8 9zM12 21c5 0 8-4 8-9-4 0-8 3-8 9z"/><path d="M12 21V9M9 5l3 4 3-4"/>',
+  Soupe:'<path d="M3 12h18a9 9 0 0 1-18 0z"/><path d="M7 8a5 5 0 0 1 10 0"/>',
+  Sauce:'<path d="M12 3c3 4 6 7.5 6 11a6 6 0 0 1-12 0c0-3.5 3-7 6-11z"/><path d="M9.5 15a2.5 2.5 0 0 0 2.5 2.5"/>',
   Dessert:'<path d="M4 20h16v-7H4z"/><path d="M4 13c2 0 2-2 4-2s2 2 4 2 2-2 4-2 2 2 4 2M12 11V7"/><circle cx="12" cy="5" r="1.5"/>',
   rapide:'<path d="M13 2L4 14h7l-1 8 9-12h-7z"/>',
   mes:'<path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/>'};
-const CATS=[['tout','Tout'],['Plat','Plats'],['entree','Entrées, soupes'],['Dessert','Desserts'],['rapide','Express'],['mes','Mes recettes']];
+const CATS=[['tout','Tout'],['Plat','Plats'],['Entrée','Entrées'],['Soupe','Soupes'],['Sauce','Sauces'],['Dessert','Desserts'],['rapide','Express'],['mes','Mes recettes']];
 let cat='tout';
 function rRec(){
   $('#cats').innerHTML=CATS.map(c=>`<button class="cat" data-cat="${c[0]}" aria-pressed="${cat===c[0]}"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">${IC[c[0]]}</svg></i>${c[1]}</button>`).join('');
   const q=W($('#q').value);
-  const l=all().filter(ok).filter(r=>cat==='tout'||(cat==='rapide'?r.t<=25:cat==='entree'?r.c!=='Plat'&&r.c!=='Dessert':cat==='mes'?r.ai:r.c===cat))
+  const l=all().filter(ok).filter(r=>cat==='tout'||(cat==='rapide'?r.t<=25:cat==='mes'?r.ai:r.c===cat))
     .filter(r=>!q.length||q.every(w=>W(r.n).some(x=>x.startsWith(w))||r.ing.some(x=>x.w.some(y=>y.startsWith(w)))));
   let L=l.map(r=>({r,f:S.pantry.length?fitInfo(r):null}));if(S.pantry.length)L.sort(bestOrder);
   $('#cnt').textContent=dbState==='ok'?L.length+' recette'+(L.length>1?'s':'')+(S.pantry.length?', de la plus proche de ton frigo à la moins proche':''):'';
@@ -535,20 +537,20 @@ const TOOLS={
     return{read:'Recherche « '+a.texte+' » : '+(l.length?l.map(o=>o.r.id+' : '+o.r.n+', '+o.r.c+', '+o.r.t+' min, '+o.f.pct+' %').join(' ; '):'aucun résultat')}},
   voir_recette(a){const r=byId(String(a.id||''));if(!r)return null;return{read:r.id+' : '+r.n+' ('+r.c+', '+r.t+' min, '+r.p+' pers.)\nIngrédients : '+r.ing.map(x=>(x.q!=null?x.q+' ':'')+(x.u?x.u+' ':'')+x.n).join(', ')+'\nÉtapes : '+r.s.join(' / ')}},
   creer_recette(a){const ing=(Array.isArray(a.ingredients)?a.ingredients:[]).map(s=>parse(String(s))).filter(x=>x.n);if(!ing.length)return'recette sans ingrédients, non créée';
-    const r={id:'u'+Date.now(),n:String(a.nom||'Recette du Chef').slice(0,80),c:['Plat','Entrée','Soupe','Dessert'].includes(a.categorie)?a.categorie:'Plat',t:Math.max(1,parseInt(a.minutes)||30),p:Math.max(1,parseInt(a.personnes)||4),ing:ing.map(x=>({q:x.q,u:x.u,n:x.n})),s:(Array.isArray(a.etapes)?a.etapes:[]).map(String)};
+    const r={id:'u'+Date.now(),n:String(a.nom||'Recette du Chef').slice(0,80),c:['Plat','Entrée','Soupe','Sauce','Dessert'].includes(a.categorie)?a.categorie:'Plat',t:Math.max(1,parseInt(a.minutes)||30),p:Math.max(1,parseInt(a.personnes)||4),ing:ing.map(x=>({q:x.q,u:x.u,n:x.n})),s:(Array.isArray(a.etapes)?a.etapes:[]).map(String)};
     if(!ok(hydr(r)))return'recette refusée : elle contient un ingrédient que tu ne manges pas';
     S.custom.push(r);return{done:'✓ Recette « '+r.n+' » créée dans Mes recettes',id:r.id}}
 };
 
 function context(){
   const pw=pW();
-  const rec=all().filter(ok).map(r=>({r,f:score(r)})).sort(bestOrder).slice(0,40);
+  const rec=all().filter(ok).filter(r=>r.c!=='Sauce').map(r=>({r,f:score(r)})).sort(bestOrder).slice(0,40);
   const cart=Object.entries(S.cart).map(([id,p])=>{const r=byId(id);return r?r.n+' ('+id+', '+p+' pers.)':''}).filter(Boolean);
   return 'ÉTAT ACTUEL DE L\'APPLI\n'+
   'Frigo : '+(S.pantry.join(', ')||'vide')+' (+ sel, poivre, huile, eau toujours dispo)\n'+
   'Ne mange pas : '+(avoidList().join(', ')||'rien')+'\n'+
   'Liste de courses : '+(cart.join(' ; ')||'aucune recette')+(S.manual.length?' ; articles : '+S.manual.map(m=>m.t).join(', '):'')+'\n'+
-  'La base contient '+all().filter(ok).length+' recettes. Les 40 plus proches du frigo (id : nom, type, durée, % des ingrédients déjà au frigo) :\n'+
+  'La base contient '+all().filter(ok).length+' recettes, dont des sauces (béchamel, pesto, sauce tomate, mayonnaise, vinaigrette… : trouve-les avec chercher_recettes). Les 40 plats, entrées, soupes et desserts les plus proches du frigo (id : nom, type, durée, % des ingrédients déjà au frigo) :\n'+
   rec.map(o=>o.r.id+' : '+o.r.n+', '+o.r.c+', '+o.r.t+' min, '+o.f.pct+' %').join('\n');
 }
 const SYS=`Tu es « Chef », l'assistant cuisine de l'appli Ma cuisine. Tu parles français, tu tutoies, tu es chaleureux et concis (3 phrases maximum, sauf pour présenter une recette).
@@ -562,7 +564,7 @@ Outils possibles dans "actions" :
 {"outil":"retirer_frigo","ingredients":["riz"]}
 {"outil":"voir_recette","id":"b3"}   (tu reçois alors le détail et tu réponds de nouveau)
 {"outil":"chercher_recettes","texte":"saumon"}   (cherche dans toute la base par nom ou ingrédient ; tu reçois les résultats et tu réponds de nouveau)
-{"outil":"creer_recette","nom":"...","categorie":"Plat","minutes":30,"personnes":4,"ingredients":["200 g riz","2 oignon","sel"],"etapes":["...","..."]}
+{"outil":"creer_recette","nom":"...","categorie":"Plat (ou Entrée, Soupe, Sauce, Dessert)","minutes":30,"personnes":4,"ingredients":["200 g riz","2 oignon","sel"],"etapes":["...","..."]}
 Règles :
 - N'utilise que des id présents dans la liste ci-dessous ou trouvés avec chercher_recettes. Si on te demande un type de plat absent de la liste, utilise chercher_recettes avant d'en créer une.
 - Propose d'abord les recettes existantes, en privilégiant celles dont les ingrédients sont déjà au frigo. Crée une recette seulement si aucune ne convient ou si on te le demande. Une recette que tu crées apparaît toute seule en carte.

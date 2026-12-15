@@ -2655,5 +2655,323 @@
 "Étaler sur une plaque et cuire 25 min à 160 °C en remuant.",
 "Laisser refroidir, conserver en bocal."
 ]
+},
+{
+"nom": "Béchamel",
+"categorie": "Sauce",
+"minutes": 10,
+"personnes": 4,
+"ingredients": [
+"500 ml lait",
+"40 g beurre",
+"40 g farine",
+"1 pincée noix de muscade",
+"sel",
+"poivre"
+],
+"etapes": [
+"Faire fondre le beurre, ajouter la farine et remuer 1 min.",
+"Verser le lait petit à petit en fouettant.",
+"Cuire jusqu'à épaississement, ajouter muscade, sel et poivre."
+]
+},
+{
+"nom": "Sauce tomate maison",
+"categorie": "Sauce",
+"minutes": 30,
+"personnes": 4,
+"ingredients": [
+"800 g pulpe de tomate",
+"1 oignon",
+"2 gousse d'ail",
+"2 c. à s. huile d'olive",
+"1 c. à c. sucre",
+"basilic",
+"sel"
+],
+"etapes": [
+"Faire revenir oignon et ail dans l'huile.",
+"Ajouter la tomate et le sucre, mijoter 20 min.",
+"Saler et ajouter le basilic. Mixer si tu la veux lisse."
+]
+},
+{
+"nom": "Pesto maison",
+"categorie": "Sauce",
+"minutes": 10,
+"personnes": 4,
+"ingredients": [
+"50 g basilic",
+"50 g parmesan",
+"30 g pignons de pin",
+"1 gousse d'ail",
+"100 ml huile d'olive"
+],
+"etapes": [
+"Mixer basilic, pignons, ail et parmesan.",
+"Ajouter l'huile en filet jusqu'à la texture voulue.",
+"Se garde 3 jours au frais, couvert d'huile."
+]
+},
+{
+"nom": "Vinaigrette à la moutarde",
+"categorie": "Sauce",
+"minutes": 5,
+"personnes": 4,
+"ingredients": [
+"1 c. à s. moutarde",
+"2 c. à s. vinaigre",
+"6 c. à s. huile",
+"sel",
+"poivre"
+],
+"etapes": [
+"Mélanger moutarde, vinaigre, sel et poivre.",
+"Ajouter l'huile en fouettant."
+]
+},
+{
+"nom": "Mayonnaise maison",
+"categorie": "Sauce",
+"minutes": 10,
+"personnes": 6,
+"ingredients": [
+"1 œuf",
+"1 c. à s. moutarde",
+"250 ml huile",
+"1 c. à c. vinaigre",
+"sel"
+],
+"etapes": [
+"Mélanger le jaune d'œuf et la moutarde (ingrédients à température ambiante).",
+"Verser l'huile en mince filet en fouettant sans arrêt.",
+"Ajouter vinaigre et sel. À consommer dans les 24 h."
+]
+},
+{
+"nom": "Sauce blanche au yaourt",
+"categorie": "Sauce",
+"minutes": 5,
+"personnes": 4,
+"ingredients": [
+"150 g yaourt nature",
+"1 gousse d'ail",
+"1 citron",
+"ciboulette",
+"sel"
+],
+"etapes": [
+"Mélanger le yaourt avec l'ail râpé et un filet de citron.",
+"Ajouter la ciboulette, saler."
+]
+},
+{
+"nom": "Tzatziki",
+"categorie": "Sauce",
+"minutes": 15,
+"personnes": 4,
+"ingredients": [
+"300 g yaourt nature",
+"1 concombre",
+"1 gousse d'ail",
+"aneth",
+"1 c. à s. huile d'olive",
+"sel"
+],
+"etapes": [
+"Râper le concombre, le saler et bien l'essorer.",
+"Mélanger avec yaourt, ail, aneth et huile."
+]
+},
+{
+"nom": "Sauce au poivre",
+"categorie": "Sauce",
+"minutes": 10,
+"personnes": 2,
+"ingredients": [
+"200 ml crème fraîche",
+"1 échalote",
+"20 g beurre",
+"1 cube bouillon",
+"1 c. à s. poivre"
+],
+"etapes": [
+"Faire revenir l'échalote au beurre avec le poivre concassé.",
+"Ajouter le bouillon émietté et la crème.",
+"Laisser réduire 5 min."
+]
+},
+{
+"nom": "Sauce aux champignons",
+"categorie": "Sauce",
+"minutes": 15,
+"personnes": 4,
+"ingredients": [
+"250 g champignons",
+"200 ml crème fraîche",
+"1 échalote",
+"20 g beurre",
+"persil"
+],
+"etapes": [
+"Faire revenir échalote et champignons au beurre.",
+"Ajouter la crème et réduire 5 min.",
+"Finir au persil."
+]
+},
+{
+"nom": "Sauce au curry",
+"categorie": "Sauce",
+"minutes": 15,
+"personnes": 4,
+"ingredients": [
+"400 ml lait de coco",
+"1 oignon",
+"1 c. à s. curry",
+"1 gousse d'ail",
+"10 g gingembre"
+],
+"etapes": [
+"Faire revenir oignon, ail et gingembre.",
+"Ajouter le curry 1 min, puis le lait de coco.",
+"Mijoter 10 min."
+]
+},
+{
+"nom": "Sauce barbecue",
+"categorie": "Sauce",
+"minutes": 15,
+"personnes": 6,
+"ingredients": [
+"200 g ketchup",
+"2 c. à s. miel",
+"1 c. à s. sauce soja",
+"1 c. à s. vinaigre",
+"1 c. à c. paprika",
+"1 gousse d'ail"
+],
+"etapes": [
+"Mettre tous les ingrédients dans une casserole.",
+"Mijoter 10 min en remuant.",
+"Laisser refroidir."
+]
+},
+{
+"nom": "Sauce teriyaki",
+"categorie": "Sauce",
+"minutes": 10,
+"personnes": 4,
+"ingredients": [
+"4 c. à s. sauce soja",
+"2 c. à s. miel",
+"10 g gingembre",
+"1 gousse d'ail",
+"1 c. à c. fécule de maïs"
+],
+"etapes": [
+"Chauffer soja, miel, gingembre et ail.",
+"Ajouter la fécule délayée dans un peu d'eau.",
+"Cuire 2 min jusqu'à ce que ça nappe."
+]
+},
+{
+"nom": "Sauce hollandaise",
+"categorie": "Sauce",
+"minutes": 15,
+"personnes": 4,
+"ingredients": [
+"3 œuf",
+"150 g beurre",
+"1 citron",
+"sel"
+],
+"etapes": [
+"Fouetter les jaunes avec 2 c. à s. d'eau au bain-marie jusqu'à mousse.",
+"Ajouter le beurre fondu petit à petit en fouettant.",
+"Finir avec le jus de citron et le sel."
+]
+},
+{
+"nom": "Beurre blanc",
+"categorie": "Sauce",
+"minutes": 20,
+"personnes": 4,
+"ingredients": [
+"2 échalote",
+"100 ml vin blanc",
+"2 c. à s. vinaigre",
+"150 g beurre",
+"sel"
+],
+"etapes": [
+"Réduire échalotes, vin et vinaigre presque à sec.",
+"À feu très doux, ajouter le beurre froid en morceaux en fouettant.",
+"Saler et filtrer si tu veux."
+]
+},
+{
+"nom": "Sauce tartare",
+"categorie": "Sauce",
+"minutes": 10,
+"personnes": 4,
+"ingredients": [
+"150 g mayonnaise",
+"2 cornichon",
+"1 c. à s. câpres",
+"1 échalote",
+"persil"
+],
+"etapes": [
+"Hacher cornichons, câpres, échalote et persil.",
+"Mélanger avec la mayonnaise."
+]
+},
+{
+"nom": "Sauce caramel au beurre salé",
+"categorie": "Sauce",
+"minutes": 15,
+"personnes": 6,
+"ingredients": [
+"150 g sucre",
+"80 g beurre",
+"150 ml crème fraîche",
+"1 pincée sel"
+],
+"etapes": [
+"Faire fondre le sucre à sec jusqu'à couleur ambrée.",
+"Hors du feu, ajouter le beurre puis la crème chaude en remuant.",
+"Ajouter le sel, laisser refroidir."
+]
+},
+{
+"nom": "Sauce chocolat",
+"categorie": "Sauce",
+"minutes": 10,
+"personnes": 4,
+"ingredients": [
+"100 g chocolat noir",
+"100 ml crème fraîche"
+],
+"etapes": [
+"Chauffer la crème.",
+"Verser sur le chocolat en morceaux et lisser."
+]
+},
+{
+"nom": "Sauce cacahuète",
+"categorie": "Sauce",
+"minutes": 10,
+"personnes": 4,
+"ingredients": [
+"3 c. à s. beurre de cacahuète",
+"200 ml lait de coco",
+"1 c. à s. sauce soja",
+"1 citron",
+"1 c. à c. curry"
+],
+"etapes": [
+"Chauffer doucement tous les ingrédients en fouettant.",
+"Ajuster avec un peu d'eau si c'est trop épais."
+]
 }
 ]
