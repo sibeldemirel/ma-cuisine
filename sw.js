@@ -1,7 +1,7 @@
 // Ma cuisine : fonctionne hors ligne après la première visite.
 // Le modèle de l'IA du téléphone est mis en cache par WebLLM lui-même : on ne le touche pas ici.
-const CACHE = 'ma-cuisine-v2';
-const SHELL = ['./', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png', './apple-touch-icon.png'];
+const CACHE = 'ma-cuisine-v3';
+const SHELL = ['./', './index.html', './recipes.json', './manifest.webmanifest', './icon-192.png', './icon-512.png', './apple-touch-icon.png'];
 const EXTRA = ['fonts.googleapis.com', 'fonts.gstatic.com', 'esm.run', 'cdn.jsdelivr.net'];
 
 self.addEventListener('install', e => {

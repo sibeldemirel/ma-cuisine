@@ -35,9 +35,22 @@ Le moteur du téléphone utilise la bibliothèque WebLLM, chargée depuis esm.ru
 - Pour les garder ou les passer sur un autre appareil : onglet Recettes → Sauvegarde → « Exporter mes données », puis « Importer » sur l'autre appareil.
 - Si tu supprimes l'appli de l'écran d'accueil ou les données de Safari ou Chrome, la liste est effacée. Exporte-la avant.
 
+## La base de recettes
+
+Les 133 recettes sont dans `recipes.json`, dans le dépôt lui-même : aucune API externe. Chaque recette a son nom, sa catégorie (Plat, Entrée, Soupe ou Dessert), son temps, son nombre de personnes, sa liste d'ingrédients et ses étapes :
+
+```json
+{"nom":"Pâtes au pesto","categorie":"Plat","minutes":15,"personnes":4,
+ "ingredients":["400 g pâtes","150 g pesto","50 g parmesan","basilic"],
+ "etapes":["Cuire les pâtes.","Mélanger avec le pesto."]}
+```
+
+Pour ajouter une recette, ajoute un objet **à la fin** du tableau (l'ordre sert d'identifiant aux recettes déjà dans ta liste de courses).
+
+**Correspondance avec ton frigo** : pour chaque recette, l'appli calcule le % de ses ingrédients que tu as. Les ingrédients principaux comptent pour 1, les ingrédients courants (oignon, beurre, farine, sucre, citron…) pour 0,5, et les épices, herbes et condiments pour 0,3. Sel, poivre, huile et eau sont considérés comme toujours disponibles. Le classement retire 10 points par ingrédient principal manquant. Les synonymes sont reconnus (spaghetti ou penne → pâtes, steak haché → bœuf haché, emmental → gruyère râpé, patates → pommes de terre…) : la liste est dans `index.html`, constantes `SYNP` et `SYNW`. Les poids sont dans `INGS`.
+
 ## Modifier l'appli
 
-- Les recettes intégrées sont dans `index.html`, dans le tableau `RAW`. Une recette s'écrit ainsi : `[nom, catégorie, minutes, personnes, 'ingrédients séparés par ;', [étapes]]`.
-- Après une modification, change le nom du cache dans `sw.js` (`ma-cuisine-v2` → `ma-cuisine-v3`) pour que les téléphones récupèrent la nouvelle version.
+- Après une modification, change le nom du cache dans `sw.js` (`ma-cuisine-v3` → `ma-cuisine-v4`) pour que les téléphones récupèrent la nouvelle version.
 
 - La consigne de Chef (son caractère et ses règles) est dans `index.html`, dans la constante `SYS`. Ses outils sont dans l'objet `TOOLS`.

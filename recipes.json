@@ -1,0 +1,2659 @@
+[
+{
+"nom": "Pâtes crème & champignons",
+"categorie": "Plat",
+"minutes": 25,
+"personnes": 4,
+"ingredients": [
+"400 g pâtes",
+"250 g champignons",
+"200 ml crème fraîche",
+"1 oignon",
+"1 gousse d'ail",
+"50 g parmesan",
+"sel",
+"poivre"
+],
+"etapes": [
+"Cuire les pâtes dans l'eau bouillante salée.",
+"Faire revenir l'oignon et l'ail émincés, puis les champignons tranchés 8 min.",
+"Verser la crème, saler, poivrer et laisser réduire 3 min.",
+"Mélanger avec les pâtes égouttées et parsemer de parmesan."
+]
+},
+{
+"nom": "Omelette aux champignons",
+"categorie": "Plat",
+"minutes": 15,
+"personnes": 2,
+"ingredients": [
+"4 œuf",
+"150 g champignons",
+"1 c. à s. beurre",
+"30 g gruyère râpé",
+"sel",
+"poivre"
+],
+"etapes": [
+"Faire dorer les champignons au beurre 5 min.",
+"Battre les œufs avec sel et poivre.",
+"Verser sur les champignons, cuire à feu moyen.",
+"Ajouter le fromage, plier l'omelette et servir."
+]
+},
+{
+"nom": "Poulet curry coco",
+"categorie": "Plat",
+"minutes": 35,
+"personnes": 4,
+"ingredients": [
+"600 g blanc de poulet",
+"400 ml lait de coco",
+"1 oignon",
+"2 gousse d'ail",
+"10 g gingembre",
+"1 c. à s. curry",
+"250 g riz",
+"coriandre",
+"1 c. à s. huile"
+],
+"etapes": [
+"Lancer la cuisson du riz.",
+"Dorer le poulet en morceaux dans l'huile, réserver.",
+"Faire revenir oignon, ail et gingembre, ajouter le curry 1 min.",
+"Verser le lait de coco, remettre le poulet et mijoter 15 min.",
+"Servir avec le riz et la coriandre."
+]
+},
+{
+"nom": "Chili con carne",
+"categorie": "Plat",
+"minutes": 45,
+"personnes": 4,
+"ingredients": [
+"500 g bœuf haché",
+"400 g haricots rouges",
+"400 g pulpe de tomate",
+"1 oignon",
+"1 poivron rouge",
+"2 gousse d'ail",
+"1 c. à c. cumin",
+"1 c. à c. paprika",
+"250 g riz",
+"sel"
+],
+"etapes": [
+"Faire revenir oignon, ail et poivron en dés.",
+"Ajouter le bœuf et le dorer.",
+"Ajouter épices, tomate et haricots égouttés, mijoter 25 min.",
+"Servir avec du riz."
+]
+},
+{
+"nom": "Ratatouille",
+"categorie": "Plat",
+"minutes": 60,
+"personnes": 4,
+"ingredients": [
+"2 courgette",
+"1 aubergine",
+"2 poivron",
+"4 tomate",
+"1 oignon",
+"2 gousse d'ail",
+"3 c. à s. huile d'olive",
+"1 c. à c. herbes de Provence",
+"sel",
+"poivre"
+],
+"etapes": [
+"Couper tous les légumes en dés.",
+"Faire revenir oignon et poivrons, puis aubergine et courgettes.",
+"Ajouter tomates, ail et herbes.",
+"Mijoter 40 min à couvert, assaisonner."
+]
+},
+{
+"nom": "Quiche saumon épinards",
+"categorie": "Plat",
+"minutes": 50,
+"personnes": 6,
+"ingredients": [
+"1 pâte brisée",
+"200 g saumon fumé",
+"200 g épinards",
+"3 œuf",
+"200 ml crème fraîche",
+"100 ml lait",
+"50 g gruyère râpé",
+"poivre"
+],
+"etapes": [
+"Préchauffer le four à 180 °C et foncer le moule.",
+"Faire tomber les épinards 3 min à la poêle.",
+"Battre œufs, crème, lait et poivre.",
+"Répartir épinards et saumon, verser l'appareil, parsemer de fromage.",
+"Cuire 35 min."
+]
+},
+{
+"nom": "Gratin dauphinois",
+"categorie": "Plat",
+"minutes": 75,
+"personnes": 4,
+"ingredients": [
+"1 kg pommes de terre",
+"300 ml crème fraîche",
+"300 ml lait",
+"2 gousse d'ail",
+"1 pincée noix de muscade",
+"20 g beurre",
+"sel",
+"poivre"
+],
+"etapes": [
+"Préchauffer le four à 160 °C, frotter le plat à l'ail et le beurrer.",
+"Éplucher et trancher finement les pommes de terre.",
+"Chauffer lait, crème, ail, muscade, sel et poivre.",
+"Disposer les pommes de terre, couvrir du mélange.",
+"Cuire 1 h jusqu'à ce que ce soit doré."
+]
+},
+{
+"nom": "Risotto aux champignons",
+"categorie": "Plat",
+"minutes": 35,
+"personnes": 4,
+"ingredients": [
+"300 g riz arborio",
+"250 g champignons",
+"1 oignon",
+"1 l bouillon",
+"100 ml vin blanc",
+"50 g parmesan",
+"30 g beurre"
+],
+"etapes": [
+"Chauffer le bouillon.",
+"Faire revenir l'oignon, ajouter le riz jusqu'à ce qu'il soit nacré.",
+"Déglacer au vin blanc.",
+"Ajouter le bouillon louche par louche pendant 18 min, avec les champignons à mi-cuisson.",
+"Hors du feu, ajouter beurre et parmesan."
+]
+},
+{
+"nom": "Velouté de potiron",
+"categorie": "Soupe",
+"minutes": 40,
+"personnes": 4,
+"ingredients": [
+"1 kg potiron",
+"1 oignon",
+"2 pomme de terre",
+"1 cube bouillon",
+"100 ml crème fraîche",
+"sel",
+"poivre"
+],
+"etapes": [
+"Éplucher et couper potiron et pommes de terre.",
+"Faire revenir l'oignon, ajouter les légumes.",
+"Couvrir d'eau avec le bouillon, cuire 25 min.",
+"Mixer avec la crème, assaisonner."
+]
+},
+{
+"nom": "Salade niçoise",
+"categorie": "Entrée",
+"minutes": 25,
+"personnes": 4,
+"ingredients": [
+"4 tomate",
+"300 g haricots verts",
+"4 œuf",
+"1 boîte de thon",
+"4 pomme de terre",
+"50 g olives noires",
+"1 salade",
+"3 c. à s. huile d'olive",
+"1 c. à s. vinaigre"
+],
+"etapes": [
+"Cuire les œufs 9 min, les pommes de terre et les haricots dans l'eau salée.",
+"Laisser refroidir, couper le tout.",
+"Disposer sur la salade avec tomates, thon et olives.",
+"Arroser d'huile et de vinaigre."
+]
+},
+{
+"nom": "Pâtes bolognaise",
+"categorie": "Plat",
+"minutes": 45,
+"personnes": 4,
+"ingredients": [
+"400 g pâtes",
+"400 g bœuf haché",
+"400 g pulpe de tomate",
+"1 oignon",
+"1 carotte",
+"2 gousse d'ail",
+"1 c. à s. concentré de tomate",
+"50 g parmesan",
+"sel",
+"poivre"
+],
+"etapes": [
+"Faire revenir oignon, carotte et ail hachés.",
+"Ajouter le bœuf et le dorer.",
+"Ajouter concentré et pulpe de tomate, mijoter 25 min.",
+"Servir sur les pâtes avec le parmesan."
+]
+},
+{
+"nom": "Saumon au four & riz citronné",
+"categorie": "Plat",
+"minutes": 25,
+"personnes": 2,
+"ingredients": [
+"2 pavé de saumon",
+"1 citron",
+"150 g riz",
+"1 c. à s. huile d'olive",
+"persil",
+"sel",
+"poivre"
+],
+"etapes": [
+"Préchauffer le four à 200 °C et cuire le riz.",
+"Poser le saumon sur une plaque, arroser d'huile et de jus de citron.",
+"Cuire 12 min.",
+"Servir avec le riz, le zeste et le persil."
+]
+},
+{
+"nom": "Shakshuka",
+"categorie": "Plat",
+"minutes": 30,
+"personnes": 2,
+"ingredients": [
+"4 œuf",
+"400 g pulpe de tomate",
+"1 poivron rouge",
+"1 oignon",
+"2 gousse d'ail",
+"1 c. à c. cumin",
+"1 c. à c. paprika",
+"coriandre"
+],
+"etapes": [
+"Faire revenir oignon, poivron et ail.",
+"Ajouter épices et tomate, mijoter 10 min.",
+"Creuser 4 puits, y casser les œufs.",
+"Couvrir et cuire 6 min, parsemer de coriandre."
+]
+},
+{
+"nom": "Dahl de lentilles corail",
+"categorie": "Plat",
+"minutes": 30,
+"personnes": 4,
+"ingredients": [
+"250 g lentilles corail",
+"400 ml lait de coco",
+"400 g pulpe de tomate",
+"1 oignon",
+"2 gousse d'ail",
+"10 g gingembre",
+"1 c. à s. curry",
+"200 g riz"
+],
+"etapes": [
+"Faire revenir oignon, ail et gingembre, ajouter le curry.",
+"Ajouter lentilles rincées, tomate, lait de coco et 300 ml d'eau.",
+"Mijoter 20 min en remuant.",
+"Servir avec le riz."
+]
+},
+{
+"nom": "Tarte tomate moutarde",
+"categorie": "Plat",
+"minutes": 45,
+"personnes": 4,
+"ingredients": [
+"1 pâte brisée",
+"5 tomate",
+"3 c. à s. moutarde",
+"80 g gruyère râpé",
+"1 c. à c. herbes de Provence",
+"1 c. à s. huile d'olive"
+],
+"etapes": [
+"Préchauffer le four à 200 °C, étaler la pâte dans le moule.",
+"Badigeonner de moutarde, parsemer de fromage.",
+"Disposer les tomates en rondelles, herbes et huile.",
+"Cuire 30 min."
+]
+},
+{
+"nom": "Crêpes",
+"categorie": "Dessert",
+"minutes": 30,
+"personnes": 4,
+"ingredients": [
+"250 g farine",
+"4 œuf",
+"500 ml lait",
+"50 g beurre",
+"1 c. à s. sucre",
+"1 pincée sel"
+],
+"etapes": [
+"Mélanger farine, sucre et sel, ajouter les œufs.",
+"Verser le lait petit à petit en fouettant.",
+"Ajouter le beurre fondu, laisser reposer 30 min si possible.",
+"Cuire dans une poêle chaude légèrement beurrée."
+]
+},
+{
+"nom": "Gâteau au yaourt",
+"categorie": "Dessert",
+"minutes": 45,
+"personnes": 6,
+"ingredients": [
+"125 g yaourt nature",
+"250 g farine",
+"150 g sucre",
+"3 œuf",
+"80 ml huile",
+"11 g levure chimique"
+],
+"etapes": [
+"Préchauffer le four à 180 °C.",
+"Mélanger yaourt, sucre et œufs.",
+"Ajouter farine, levure puis huile.",
+"Verser dans un moule beurré et cuire 30 min."
+]
+},
+{
+"nom": "Hachis parmentier",
+"categorie": "Plat",
+"minutes": 60,
+"personnes": 4,
+"ingredients": [
+"1 kg pommes de terre",
+"500 g bœuf haché",
+"1 oignon",
+"200 ml lait",
+"40 g beurre",
+"60 g gruyère râpé",
+"sel",
+"poivre"
+],
+"etapes": [
+"Cuire les pommes de terre et les écraser en purée avec lait et beurre.",
+"Faire revenir l'oignon et le bœuf, assaisonner.",
+"Mettre la viande dans un plat, couvrir de purée et de fromage.",
+"Gratiner 20 min à 200 °C."
+]
+},
+{
+"nom": "Poulet rôti & pommes de terre",
+"categorie": "Plat",
+"minutes": 75,
+"personnes": 4,
+"ingredients": [
+"1 poulet",
+"800 g pommes de terre",
+"4 gousse d'ail",
+"1 citron",
+"2 c. à s. huile d'olive",
+"1 c. à c. herbes de Provence",
+"sel",
+"poivre"
+],
+"etapes": [
+"Préchauffer le four à 210 °C.",
+"Glisser le citron coupé dans le poulet, l'huiler et l'assaisonner.",
+"Entourer de pommes de terre en quartiers et d'ail en chemise.",
+"Rôtir 1 h en arrosant de temps en temps."
+]
+},
+{
+"nom": "Wok de nouilles au poulet",
+"categorie": "Plat",
+"minutes": 25,
+"personnes": 2,
+"ingredients": [
+"150 g nouilles",
+"250 g blanc de poulet",
+"1 carotte",
+"1 poivron",
+"100 g champignons",
+"3 c. à s. sauce soja",
+"1 gousse d'ail",
+"10 g gingembre",
+"1 c. à s. huile"
+],
+"etapes": [
+"Cuire les nouilles selon le paquet.",
+"Saisir le poulet en lamelles dans l'huile très chaude.",
+"Ajouter les légumes en lanières, ail et gingembre, 5 min.",
+"Ajouter nouilles et sauce soja, mélanger 2 min."
+]
+},
+{
+"nom": "Fajitas au poulet",
+"categorie": "Plat",
+"minutes": 30,
+"personnes": 4,
+"ingredients": [
+"8 tortilla",
+"500 g blanc de poulet",
+"2 poivron",
+"1 oignon",
+"1 avocat",
+"100 ml crème fraîche",
+"1 c. à c. paprika",
+"1 c. à c. cumin",
+"1 citron"
+],
+"etapes": [
+"Couper poulet, poivrons et oignon en lanières.",
+"Saisir le poulet avec les épices, ajouter les légumes 6 min.",
+"Écraser l'avocat avec le jus de citron.",
+"Garnir les tortillas chaudes de poulet, avocat et crème."
+]
+},
+{
+"nom": "Gnocchis tomate mozzarella",
+"categorie": "Plat",
+"minutes": 20,
+"personnes": 2,
+"ingredients": [
+"500 g gnocchis",
+"400 g pulpe de tomate",
+"1 mozzarella",
+"1 gousse d'ail",
+"basilic",
+"1 c. à s. huile d'olive"
+],
+"etapes": [
+"Faire revenir l'ail dans l'huile, ajouter la tomate 8 min.",
+"Dorer les gnocchis à la poêle ou les cuire à l'eau.",
+"Mélanger avec la sauce, ajouter la mozzarella en morceaux.",
+"Gratiner 5 min sous le gril, finir au basilic."
+]
+},
+{
+"nom": "Velouté de carottes",
+"categorie": "Soupe",
+"minutes": 35,
+"personnes": 4,
+"ingredients": [
+"800 g carottes",
+"1 oignon",
+"1 pomme de terre",
+"1 cube bouillon",
+"100 ml lait de coco",
+"1 c. à c. cumin"
+],
+"etapes": [
+"Éplucher et couper carottes et pomme de terre.",
+"Faire revenir l'oignon avec le cumin.",
+"Ajouter légumes, bouillon et eau à hauteur, cuire 25 min.",
+"Mixer avec le lait de coco."
+]
+},
+{
+"nom": "Mousse au chocolat",
+"categorie": "Dessert",
+"minutes": 20,
+"personnes": 4,
+"ingredients": [
+"200 g chocolat noir",
+"6 œuf",
+"20 g sucre",
+"1 pincée sel"
+],
+"etapes": [
+"Faire fondre le chocolat au bain-marie.",
+"Séparer les blancs des jaunes, mélanger les jaunes au chocolat tiédi.",
+"Monter les blancs en neige avec le sel, ajouter le sucre.",
+"Incorporer délicatement, réserver 3 h au frais."
+]
+},
+{
+"nom": "Pancakes",
+"categorie": "Dessert",
+"minutes": 20,
+"personnes": 4,
+"ingredients": [
+"250 g farine",
+"2 œuf",
+"300 ml lait",
+"30 g sucre",
+"11 g levure chimique",
+"30 g beurre"
+],
+"etapes": [
+"Mélanger farine, sucre et levure.",
+"Ajouter œufs, lait puis beurre fondu.",
+"Cuire de petites louches dans une poêle chaude, 1 à 2 min par face."
+]
+},
+{
+"nom": "Riz sauté aux œufs",
+"categorie": "Plat",
+"minutes": 20,
+"personnes": 2,
+"ingredients": [
+"250 g riz",
+"3 œuf",
+"1 carotte",
+"100 g maïs",
+"1 oignon",
+"2 c. à s. sauce soja",
+"1 c. à s. huile"
+],
+"etapes": [
+"Cuire le riz (idéalement la veille).",
+"Faire sauter oignon et carotte en dés dans l'huile.",
+"Ajouter le riz, le maïs, puis les œufs battus en remuant.",
+"Assaisonner à la sauce soja."
+]
+},
+{
+"nom": "Courgettes farcies",
+"categorie": "Plat",
+"minutes": 55,
+"personnes": 4,
+"ingredients": [
+"4 courgette",
+"400 g bœuf haché",
+"1 oignon",
+"1 gousse d'ail",
+"1 œuf",
+"50 g gruyère râpé",
+"persil",
+"sel",
+"poivre"
+],
+"etapes": [
+"Préchauffer le four à 190 °C, couper les courgettes en deux et les évider.",
+"Faire revenir oignon, ail, chair de courgette et bœuf.",
+"Hors du feu, ajouter œuf et persil.",
+"Farcir, parsemer de fromage et cuire 30 min."
+]
+},
+{
+"nom": "Salade grecque",
+"categorie": "Entrée",
+"minutes": 15,
+"personnes": 4,
+"ingredients": [
+"4 tomate",
+"1 concombre",
+"200 g feta",
+"1 oignon rouge",
+"50 g olives noires",
+"3 c. à s. huile d'olive",
+"1 c. à c. origan"
+],
+"etapes": [
+"Couper tomates, concombre et oignon.",
+"Ajouter olives et feta en cubes.",
+"Assaisonner d'huile et d'origan."
+]
+},
+{
+"nom": "Soupe de lentilles corail",
+"categorie": "Soupe",
+"minutes": 35,
+"personnes": 4,
+"ingredients": [
+"200 g lentilles corail",
+"1 oignon",
+"1 carotte",
+"1 pomme de terre",
+"1 c. à s. concentré de tomate",
+"1 c. à c. cumin",
+"1 c. à c. paprika",
+"1 citron",
+"1 l eau"
+],
+"etapes": [
+"Faire revenir oignon et carotte, ajouter concentré et épices.",
+"Ajouter lentilles, pomme de terre et eau.",
+"Cuire 25 min puis mixer.",
+"Servir avec un filet de citron."
+]
+},
+{
+"nom": "Crumble aux pommes",
+"categorie": "Dessert",
+"minutes": 45,
+"personnes": 6,
+"ingredients": [
+"6 pomme",
+"150 g farine",
+"100 g sucre",
+"100 g beurre",
+"1 c. à c. cannelle"
+],
+"etapes": [
+"Préchauffer le four à 180 °C.",
+"Couper les pommes en dés dans un plat, saupoudrer de cannelle.",
+"Sabler farine, sucre et beurre du bout des doigts.",
+"Couvrir les pommes et cuire 35 min."
+]
+},
+{
+"nom": "Lasagnes à la bolognaise",
+"categorie": "Plat",
+"minutes": 90,
+"personnes": 6,
+"ingredients": [
+"250 g feuilles de lasagne",
+"500 g bœuf haché",
+"400 g pulpe de tomate",
+"1 oignon",
+"1 carotte",
+"500 ml lait",
+"50 g beurre",
+"50 g farine",
+"100 g gruyère râpé",
+"sel",
+"poivre"
+],
+"etapes": [
+"Préparer une bolognaise : oignon, carotte, bœuf puis tomate, 20 min.",
+"Faire une béchamel : beurre fondu, farine, puis lait en fouettant jusqu'à épaississement.",
+"Alterner pâtes, bolognaise et béchamel dans un plat.",
+"Parsemer de fromage et cuire 40 min à 180 °C."
+]
+},
+{
+"nom": "Couscous au poulet",
+"categorie": "Plat",
+"minutes": 70,
+"personnes": 4,
+"ingredients": [
+"600 g poulet",
+"300 g semoule",
+"2 carotte",
+"2 courgette",
+"1 navet",
+"400 g pois chiches",
+"1 oignon",
+"1 c. à s. ras el hanout",
+"1 c. à s. concentré de tomate",
+"sel"
+],
+"etapes": [
+"Dorer le poulet et l'oignon dans une cocotte.",
+"Ajouter épices, concentré, légumes en morceaux et eau à hauteur, mijoter 40 min.",
+"Ajouter les pois chiches 10 min avant la fin.",
+"Préparer la semoule à l'eau bouillante et servir avec le bouillon."
+]
+},
+{
+"nom": "Tajine de poulet citron olives",
+"categorie": "Plat",
+"minutes": 60,
+"personnes": 4,
+"ingredients": [
+"800 g poulet",
+"1 citron",
+"100 g olives",
+"2 oignon",
+"2 gousse d'ail",
+"1 c. à c. cumin",
+"1 c. à c. curcuma",
+"coriandre",
+"300 g semoule"
+],
+"etapes": [
+"Dorer le poulet avec oignons et ail.",
+"Ajouter épices, citron en quartiers et un verre d'eau.",
+"Mijoter 40 min à couvert, ajouter les olives 10 min avant la fin.",
+"Servir avec la semoule et la coriandre."
+]
+},
+{
+"nom": "Blanquette de veau",
+"categorie": "Plat",
+"minutes": 120,
+"personnes": 4,
+"ingredients": [
+"800 g veau",
+"2 carotte",
+"250 g champignons",
+"1 oignon",
+"200 ml crème fraîche",
+"1 œuf",
+"30 g beurre",
+"30 g farine",
+"1 cube bouillon",
+"250 g riz"
+],
+"etapes": [
+"Couvrir le veau d'eau avec bouillon, carottes et oignon, mijoter 1 h 30.",
+"Faire revenir les champignons au beurre.",
+"Lier 50 cl de bouillon avec beurre et farine, ajouter crème et jaune d'œuf hors du feu.",
+"Remettre viande et légumes dans la sauce, servir avec le riz."
+]
+},
+{
+"nom": "Bœuf bourguignon",
+"categorie": "Plat",
+"minutes": 180,
+"personnes": 6,
+"ingredients": [
+"1 kg bœuf",
+"750 ml vin rouge",
+"3 carotte",
+"250 g champignons",
+"2 oignon",
+"2 gousse d'ail",
+"1 c. à s. farine",
+"thym",
+"laurier",
+"sel",
+"poivre"
+],
+"etapes": [
+"Dorer le bœuf en morceaux, ajouter oignons et farine.",
+"Verser le vin, ajouter carottes, ail, thym et laurier.",
+"Mijoter 2 h 30 à couvert à feu doux.",
+"Ajouter les champignons 20 min avant la fin."
+]
+},
+{
+"nom": "Steak frites maison",
+"categorie": "Plat",
+"minutes": 40,
+"personnes": 2,
+"ingredients": [
+"2 steak",
+"800 g pommes de terre",
+"2 c. à s. huile",
+"sel",
+"poivre"
+],
+"etapes": [
+"Couper les pommes de terre en frites, les sécher.",
+"Les cuire au four à 220 °C 30 min avec l'huile, en remuant.",
+"Saisir les steaks 2 à 3 min par face.",
+"Saler, poivrer et servir."
+]
+},
+{
+"nom": "Poulet à la crème et champignons",
+"categorie": "Plat",
+"minutes": 25,
+"personnes": 4,
+"ingredients": [
+"600 g poulet",
+"200 ml crème fraîche",
+"200 g champignons",
+"1 échalote",
+"300 g pâtes",
+"sel",
+"poivre"
+],
+"etapes": [
+"Cuire les pâtes.",
+"Dorer le poulet en lanières, réserver.",
+"Faire revenir échalote et champignons, verser la crème.",
+"Remettre le poulet 5 min et servir avec les pâtes."
+]
+},
+{
+"nom": "Poulet basquaise",
+"categorie": "Plat",
+"minutes": 60,
+"personnes": 4,
+"ingredients": [
+"800 g poulet",
+"3 poivron",
+"4 tomate",
+"2 oignon",
+"2 gousse d'ail",
+"1 c. à c. paprika",
+"250 g riz"
+],
+"etapes": [
+"Dorer le poulet, réserver.",
+"Faire revenir oignons et poivrons en lanières.",
+"Ajouter tomates, ail, paprika et le poulet, mijoter 40 min.",
+"Servir avec le riz."
+]
+},
+{
+"nom": "Poulet tikka masala",
+"categorie": "Plat",
+"minutes": 45,
+"personnes": 4,
+"ingredients": [
+"600 g poulet",
+"150 g yaourt nature",
+"400 g pulpe de tomate",
+"200 ml crème fraîche",
+"1 oignon",
+"2 gousse d'ail",
+"10 g gingembre",
+"2 c. à s. curry",
+"250 g riz"
+],
+"etapes": [
+"Mariner le poulet avec yaourt et la moitié du curry.",
+"Faire revenir oignon, ail, gingembre et le reste du curry.",
+"Ajouter tomate et poulet, mijoter 20 min.",
+"Ajouter la crème et servir avec le riz."
+]
+},
+{
+"nom": "Curry de pois chiches épinards",
+"categorie": "Plat",
+"minutes": 30,
+"personnes": 4,
+"ingredients": [
+"800 g pois chiches",
+"400 ml lait de coco",
+"200 g épinards",
+"400 g pulpe de tomate",
+"1 oignon",
+"2 gousse d'ail",
+"1 c. à s. curry",
+"250 g riz"
+],
+"etapes": [
+"Faire revenir oignon, ail et curry.",
+"Ajouter tomate, lait de coco et pois chiches, mijoter 15 min.",
+"Ajouter les épinards 3 min.",
+"Servir avec le riz."
+]
+},
+{
+"nom": "Chili sin carne",
+"categorie": "Plat",
+"minutes": 40,
+"personnes": 4,
+"ingredients": [
+"400 g haricots rouges",
+"150 g lentilles corail",
+"400 g pulpe de tomate",
+"1 poivron",
+"1 oignon",
+"150 g maïs",
+"1 c. à c. cumin",
+"1 c. à c. paprika",
+"250 g riz"
+],
+"etapes": [
+"Faire revenir oignon et poivron.",
+"Ajouter épices, tomate, lentilles et 300 ml d'eau, cuire 15 min.",
+"Ajouter haricots et maïs 10 min.",
+"Servir avec le riz."
+]
+},
+{
+"nom": "Pâtes au pesto",
+"categorie": "Plat",
+"minutes": 15,
+"personnes": 4,
+"ingredients": [
+"400 g pâtes",
+"150 g pesto",
+"50 g parmesan",
+"basilic"
+],
+"etapes": [
+"Cuire les pâtes.",
+"Mélanger avec le pesto et un peu d'eau de cuisson.",
+"Servir avec parmesan et basilic."
+]
+},
+{
+"nom": "Pâtes au thon et à la tomate",
+"categorie": "Plat",
+"minutes": 20,
+"personnes": 4,
+"ingredients": [
+"400 g pâtes",
+"1 boîte de thon",
+"400 g pulpe de tomate",
+"1 oignon",
+"1 gousse d'ail",
+"1 c. à c. herbes de Provence"
+],
+"etapes": [
+"Faire revenir oignon et ail, ajouter tomate et herbes, 10 min.",
+"Ajouter le thon émietté.",
+"Mélanger avec les pâtes cuites."
+]
+},
+{
+"nom": "Pâtes au saumon",
+"categorie": "Plat",
+"minutes": 20,
+"personnes": 4,
+"ingredients": [
+"400 g pâtes",
+"200 g saumon fumé",
+"200 ml crème fraîche",
+"1 citron",
+"aneth",
+"poivre"
+],
+"etapes": [
+"Cuire les pâtes.",
+"Chauffer la crème avec le zeste de citron.",
+"Ajouter le saumon en lanières hors du feu, mélanger avec les pâtes et l'aneth."
+]
+},
+{
+"nom": "One pot pasta tomate basilic",
+"categorie": "Plat",
+"minutes": 20,
+"personnes": 4,
+"ingredients": [
+"400 g pâtes",
+"4 tomate",
+"1 oignon",
+"2 gousse d'ail",
+"1 l eau",
+"basilic",
+"50 g parmesan",
+"2 c. à s. huile d'olive"
+],
+"etapes": [
+"Mettre pâtes crues, tomates, oignon, ail, huile et eau dans une grande poêle.",
+"Cuire 12 min en remuant souvent jusqu'à absorption.",
+"Ajouter basilic et parmesan."
+]
+},
+{
+"nom": "Mac and cheese",
+"categorie": "Plat",
+"minutes": 30,
+"personnes": 4,
+"ingredients": [
+"400 g pâtes",
+"500 ml lait",
+"40 g beurre",
+"40 g farine",
+"200 g cheddar",
+"sel"
+],
+"etapes": [
+"Cuire les pâtes.",
+"Faire une béchamel avec beurre, farine et lait.",
+"Ajouter le cheddar râpé, mélanger aux pâtes.",
+"Gratiner 10 min si tu veux."
+]
+},
+{
+"nom": "Pâtes courgettes et chèvre",
+"categorie": "Plat",
+"minutes": 20,
+"personnes": 4,
+"ingredients": [
+"400 g pâtes",
+"2 courgette",
+"150 g chèvre",
+"1 gousse d'ail",
+"basilic",
+"2 c. à s. huile d'olive"
+],
+"etapes": [
+"Cuire les pâtes.",
+"Poêler les courgettes en dés avec l'ail.",
+"Mélanger pâtes, courgettes et chèvre émietté, finir au basilic."
+]
+},
+{
+"nom": "Spaghetti aux crevettes et à l'ail",
+"categorie": "Plat",
+"minutes": 20,
+"personnes": 2,
+"ingredients": [
+"200 g pâtes",
+"250 g crevettes",
+"3 gousse d'ail",
+"persil",
+"1 citron",
+"3 c. à s. huile d'olive"
+],
+"etapes": [
+"Cuire les pâtes.",
+"Saisir les crevettes avec l'ail dans l'huile 3 min.",
+"Mélanger aux pâtes avec persil et citron."
+]
+},
+{
+"nom": "Gratin de pâtes à la dinde",
+"categorie": "Plat",
+"minutes": 35,
+"personnes": 4,
+"ingredients": [
+"400 g pâtes",
+"200 ml crème fraîche",
+"150 g gruyère râpé",
+"200 g dinde",
+"sel",
+"poivre"
+],
+"etapes": [
+"Cuire les pâtes un peu fermes.",
+"Mélanger avec crème, dinde en dés et la moitié du fromage.",
+"Couvrir du reste de fromage et gratiner 15 min à 200 °C."
+]
+},
+{
+"nom": "Pizza margherita",
+"categorie": "Plat",
+"minutes": 25,
+"personnes": 2,
+"ingredients": [
+"1 pâte à pizza",
+"150 g pulpe de tomate",
+"1 mozzarella",
+"basilic",
+"1 c. à s. huile d'olive",
+"1 c. à c. origan"
+],
+"etapes": [
+"Préchauffer le four à 250 °C.",
+"Étaler la pâte, couvrir de tomate et d'origan.",
+"Ajouter la mozzarella, cuire 12 min.",
+"Finir avec basilic et huile."
+]
+},
+{
+"nom": "Pizza chèvre miel",
+"categorie": "Plat",
+"minutes": 25,
+"personnes": 2,
+"ingredients": [
+"1 pâte à pizza",
+"100 ml crème fraîche",
+"150 g chèvre",
+"1 c. à s. miel",
+"30 g noix",
+"1 salade"
+],
+"etapes": [
+"Préchauffer le four à 250 °C.",
+"Étaler la pâte, couvrir de crème et de chèvre.",
+"Cuire 12 min, arroser de miel, ajouter noix et salade."
+]
+},
+{
+"nom": "Tarte aux poireaux",
+"categorie": "Plat",
+"minutes": 50,
+"personnes": 6,
+"ingredients": [
+"1 pâte brisée",
+"3 poireau",
+"3 œuf",
+"200 ml crème fraîche",
+"100 g gruyère râpé",
+"20 g beurre"
+],
+"etapes": [
+"Faire fondre les poireaux émincés au beurre 15 min.",
+"Battre œufs et crème.",
+"Garnir la pâte, verser, parsemer de fromage.",
+"Cuire 30 min à 180 °C."
+]
+},
+{
+"nom": "Quiche au thon et à la tomate",
+"categorie": "Plat",
+"minutes": 45,
+"personnes": 6,
+"ingredients": [
+"1 pâte brisée",
+"1 boîte de thon",
+"3 œuf",
+"200 ml crème fraîche",
+"100 g gruyère râpé",
+"2 tomate"
+],
+"etapes": [
+"Préchauffer à 180 °C et foncer le moule.",
+"Répartir thon et tomates en rondelles.",
+"Verser œufs battus avec crème, ajouter le fromage.",
+"Cuire 35 min."
+]
+},
+{
+"nom": "Tarte fine courgette chèvre",
+"categorie": "Plat",
+"minutes": 40,
+"personnes": 4,
+"ingredients": [
+"1 pâte feuilletée",
+"2 courgette",
+"150 g chèvre",
+"1 c. à s. huile d'olive",
+"thym"
+],
+"etapes": [
+"Préchauffer à 200 °C.",
+"Disposer courgettes en fines rondelles sur la pâte.",
+"Ajouter chèvre, huile et thym, cuire 25 min."
+]
+},
+{
+"nom": "Croque-monsieur à la dinde",
+"categorie": "Plat",
+"minutes": 15,
+"personnes": 2,
+"ingredients": [
+"4 pain de mie",
+"100 g dinde",
+"80 g gruyère râpé",
+"20 g beurre"
+],
+"etapes": [
+"Beurrer le pain de mie.",
+"Garnir de dinde et de fromage, refermer.",
+"Cuire 10 min au four à 200 °C ou à la poêle."
+]
+},
+{
+"nom": "Burger maison",
+"categorie": "Plat",
+"minutes": 30,
+"personnes": 4,
+"ingredients": [
+"4 pain à burger",
+"500 g bœuf haché",
+"1 tomate",
+"1 oignon rouge",
+"100 g cheddar",
+"1 salade",
+"2 c. à s. ketchup"
+],
+"etapes": [
+"Former 4 steaks, saler, poivrer.",
+"Les cuire 3 min par face, ajouter le cheddar à la fin.",
+"Toaster les pains et monter avec salade, tomate, oignon et ketchup."
+]
+},
+{
+"nom": "Quesadillas au poulet",
+"categorie": "Plat",
+"minutes": 20,
+"personnes": 2,
+"ingredients": [
+"4 tortilla",
+"250 g poulet",
+"100 g cheddar",
+"1 poivron",
+"100 g maïs",
+"1 c. à c. paprika"
+],
+"etapes": [
+"Poêler poulet et poivron avec le paprika.",
+"Garnir une tortilla de poulet, maïs et cheddar, couvrir d'une autre.",
+"Dorer 2 min par face, couper en parts."
+]
+},
+{
+"nom": "Burritos aux haricots",
+"categorie": "Plat",
+"minutes": 30,
+"personnes": 4,
+"ingredients": [
+"8 tortilla",
+"400 g haricots rouges",
+"200 g riz",
+"150 g maïs",
+"100 g cheddar",
+"1 oignon",
+"1 c. à c. cumin",
+"1 avocat"
+],
+"etapes": [
+"Cuire le riz.",
+"Faire revenir oignon, cumin, haricots et maïs.",
+"Garnir les tortillas de riz, haricots, cheddar et avocat, rouler."
+]
+},
+{
+"nom": "Saumon teriyaki",
+"categorie": "Plat",
+"minutes": 25,
+"personnes": 2,
+"ingredients": [
+"2 pavé de saumon",
+"3 c. à s. sauce soja",
+"1 c. à s. miel",
+"10 g gingembre",
+"150 g riz",
+"1 c. à s. sésame"
+],
+"etapes": [
+"Cuire le riz.",
+"Saisir le saumon 3 min par face.",
+"Ajouter soja, miel et gingembre, laisser caraméliser.",
+"Servir avec le riz et le sésame."
+]
+},
+{
+"nom": "Cabillaud en papillote",
+"categorie": "Plat",
+"minutes": 30,
+"personnes": 2,
+"ingredients": [
+"300 g cabillaud",
+"2 courgette",
+"2 tomate",
+"1 citron",
+"2 c. à s. huile d'olive",
+"thym"
+],
+"etapes": [
+"Préchauffer à 200 °C.",
+"Déposer légumes en rondelles et poisson sur du papier cuisson.",
+"Ajouter citron, huile et thym, fermer.",
+"Cuire 20 min."
+]
+},
+{
+"nom": "Poisson pané maison",
+"categorie": "Plat",
+"minutes": 25,
+"personnes": 2,
+"ingredients": [
+"300 g cabillaud",
+"1 œuf",
+"50 g farine",
+"80 g chapelure",
+"1 citron",
+"3 c. à s. huile"
+],
+"etapes": [
+"Couper le poisson en morceaux.",
+"Passer dans farine, œuf battu puis chapelure.",
+"Dorer à la poêle 3 min par face, servir avec le citron."
+]
+},
+{
+"nom": "Crevettes à l'ail et riz",
+"categorie": "Plat",
+"minutes": 20,
+"personnes": 2,
+"ingredients": [
+"300 g crevettes",
+"3 gousse d'ail",
+"150 g riz",
+"persil",
+"30 g beurre",
+"1 citron"
+],
+"etapes": [
+"Cuire le riz.",
+"Faire sauter les crevettes au beurre avec l'ail 3 min.",
+"Ajouter persil et citron, servir sur le riz."
+]
+},
+{
+"nom": "Paella poulet crevettes",
+"categorie": "Plat",
+"minutes": 60,
+"personnes": 4,
+"ingredients": [
+"300 g riz",
+"400 g poulet",
+"200 g crevettes",
+"1 poivron",
+"1 oignon",
+"2 tomate",
+"1 c. à c. curcuma",
+"1 cube bouillon",
+"2 gousse d'ail"
+],
+"etapes": [
+"Dorer le poulet, puis oignon, poivron et ail.",
+"Ajouter riz, tomates, curcuma, bouillon et 800 ml d'eau.",
+"Cuire 18 min sans remuer, ajouter les crevettes à 10 min de la fin."
+]
+},
+{
+"nom": "Risotto aux poireaux",
+"categorie": "Plat",
+"minutes": 35,
+"personnes": 4,
+"ingredients": [
+"300 g riz arborio",
+"2 poireau",
+"1 cube bouillon",
+"50 g parmesan",
+"30 g beurre",
+"100 ml vin blanc"
+],
+"etapes": [
+"Fondre les poireaux au beurre.",
+"Ajouter le riz, le nacrer, déglacer au vin.",
+"Ajouter le bouillon chaud louche par louche 18 min.",
+"Finir avec parmesan."
+]
+},
+{
+"nom": "Poké bowl au saumon",
+"categorie": "Plat",
+"minutes": 25,
+"personnes": 2,
+"ingredients": [
+"150 g riz",
+"200 g saumon",
+"1 avocat",
+"1 concombre",
+"1 carotte",
+"2 c. à s. sauce soja",
+"1 c. à s. sésame"
+],
+"etapes": [
+"Cuire le riz et le laisser tiédir.",
+"Couper saumon cru très frais, avocat, concombre et carotte.",
+"Disposer sur le riz, arroser de soja, parsemer de sésame."
+]
+},
+{
+"nom": "Nouilles sautées aux crevettes",
+"categorie": "Plat",
+"minutes": 20,
+"personnes": 2,
+"ingredients": [
+"150 g nouilles",
+"200 g crevettes",
+"1 poivron",
+"1 carotte",
+"1 oignon",
+"3 c. à s. sauce soja",
+"1 gousse d'ail"
+],
+"etapes": [
+"Cuire les nouilles.",
+"Faire sauter les légumes en lanières à feu vif.",
+"Ajouter crevettes et ail 3 min, puis nouilles et soja."
+]
+},
+{
+"nom": "Pad thaï au poulet",
+"categorie": "Plat",
+"minutes": 30,
+"personnes": 2,
+"ingredients": [
+"150 g nouilles",
+"250 g poulet",
+"2 œuf",
+"60 g cacahuètes",
+"1 citron",
+"3 c. à s. sauce soja",
+"1 c. à s. sucre",
+"coriandre"
+],
+"etapes": [
+"Tremper ou cuire les nouilles de riz.",
+"Saisir le poulet, pousser sur le côté et brouiller les œufs.",
+"Ajouter nouilles, soja, sucre et citron.",
+"Servir avec cacahuètes concassées et coriandre."
+]
+},
+{
+"nom": "Bœuf sauté aux oignons",
+"categorie": "Plat",
+"minutes": 25,
+"personnes": 2,
+"ingredients": [
+"300 g bœuf",
+"2 oignon",
+"3 c. à s. sauce soja",
+"10 g gingembre",
+"150 g riz",
+"1 c. à s. huile"
+],
+"etapes": [
+"Cuire le riz.",
+"Saisir le bœuf en lamelles à feu vif, réserver.",
+"Faire sauter oignons et gingembre, remettre le bœuf avec le soja."
+]
+},
+{
+"nom": "Boulettes de bœuf à la tomate",
+"categorie": "Plat",
+"minutes": 40,
+"personnes": 4,
+"ingredients": [
+"500 g bœuf haché",
+"1 oignon",
+"1 œuf",
+"persil",
+"1 c. à c. cumin",
+"400 g pulpe de tomate",
+"300 g semoule"
+],
+"etapes": [
+"Mélanger bœuf, oignon haché, œuf, persil et cumin, former des boulettes.",
+"Les dorer à la poêle.",
+"Ajouter la tomate et mijoter 20 min.",
+"Servir avec la semoule."
+]
+},
+{
+"nom": "Gratin de courgettes",
+"categorie": "Plat",
+"minutes": 45,
+"personnes": 4,
+"ingredients": [
+"4 courgette",
+"3 œuf",
+"200 ml crème fraîche",
+"100 g gruyère râpé",
+"1 gousse d'ail"
+],
+"etapes": [
+"Poêler les courgettes en rondelles avec l'ail 10 min.",
+"Les mettre dans un plat.",
+"Couvrir d'œufs battus avec crème, puis de fromage.",
+"Cuire 25 min à 180 °C."
+]
+},
+{
+"nom": "Gratin de chou-fleur",
+"categorie": "Plat",
+"minutes": 45,
+"personnes": 4,
+"ingredients": [
+"1 chou-fleur",
+"500 ml lait",
+"40 g beurre",
+"40 g farine",
+"100 g gruyère râpé",
+"1 pincée noix de muscade"
+],
+"etapes": [
+"Cuire le chou-fleur en fleurettes 10 min à l'eau.",
+"Faire une béchamel avec beurre, farine, lait et muscade.",
+"Napper le chou-fleur, parsemer de fromage, gratiner 20 min."
+]
+},
+{
+"nom": "Lasagnes épinards ricotta",
+"categorie": "Plat",
+"minutes": 60,
+"personnes": 6,
+"ingredients": [
+"250 g feuilles de lasagne",
+"500 g épinards",
+"250 g ricotta",
+"400 g pulpe de tomate",
+"1 mozzarella",
+"50 g parmesan",
+"2 gousse d'ail"
+],
+"etapes": [
+"Faire tomber les épinards avec l'ail, mélanger à la ricotta.",
+"Alterner tomate, pâtes et épinards dans un plat.",
+"Finir par mozzarella et parmesan, cuire 35 min à 180 °C."
+]
+},
+{
+"nom": "Tortilla espagnole",
+"categorie": "Plat",
+"minutes": 40,
+"personnes": 4,
+"ingredients": [
+"6 œuf",
+"600 g pommes de terre",
+"1 oignon",
+"4 c. à s. huile d'olive",
+"sel"
+],
+"etapes": [
+"Cuire doucement pommes de terre en fines tranches et oignon dans l'huile 20 min.",
+"Mélanger aux œufs battus salés.",
+"Cuire à la poêle à feu doux, retourner à l'aide d'une assiette."
+]
+},
+{
+"nom": "Frittata courgettes feta",
+"categorie": "Plat",
+"minutes": 25,
+"personnes": 4,
+"ingredients": [
+"6 œuf",
+"2 courgette",
+"100 g feta",
+"1 oignon",
+"menthe"
+],
+"etapes": [
+"Poêler oignon et courgettes.",
+"Verser les œufs battus, ajouter feta et menthe.",
+"Cuire à feu doux puis 5 min sous le gril du four."
+]
+},
+{
+"nom": "Œufs cocotte",
+"categorie": "Plat",
+"minutes": 15,
+"personnes": 2,
+"ingredients": [
+"4 œuf",
+"100 ml crème fraîche",
+"30 g gruyère râpé",
+"ciboulette"
+],
+"etapes": [
+"Préchauffer à 180 °C.",
+"Mettre crème et un œuf dans chaque ramequin, ajouter fromage.",
+"Cuire 10 min au bain-marie, finir à la ciboulette."
+]
+},
+{
+"nom": "Bowl de quinoa et légumes rôtis",
+"categorie": "Plat",
+"minutes": 40,
+"personnes": 2,
+"ingredients": [
+"150 g quinoa",
+"1 patate douce",
+"1 poivron",
+"200 g pois chiches",
+"1 avocat",
+"1 citron",
+"1 c. à c. paprika"
+],
+"etapes": [
+"Rôtir patate douce, poivron et pois chiches au paprika 25 min à 200 °C.",
+"Cuire le quinoa.",
+"Assembler avec l'avocat et un filet de citron."
+]
+},
+{
+"nom": "Patates douces farcies",
+"categorie": "Plat",
+"minutes": 50,
+"personnes": 2,
+"ingredients": [
+"2 patate douce",
+"200 g haricots rouges",
+"100 g maïs",
+"80 g cheddar",
+"1 avocat"
+],
+"etapes": [
+"Cuire les patates douces entières 40 min à 200 °C.",
+"Les ouvrir, garnir de haricots, maïs et cheddar.",
+"Remettre 5 min au four, servir avec l'avocat."
+]
+},
+{
+"nom": "Gnocchis poêlés aux épinards",
+"categorie": "Plat",
+"minutes": 20,
+"personnes": 2,
+"ingredients": [
+"500 g gnocchis",
+"200 g épinards",
+"100 ml crème fraîche",
+"50 g parmesan",
+"1 gousse d'ail"
+],
+"etapes": [
+"Dorer les gnocchis à la poêle.",
+"Ajouter ail et épinards jusqu'à ce qu'ils tombent.",
+"Ajouter crème et parmesan."
+]
+},
+{
+"nom": "Légumes rôtis au four",
+"categorie": "Plat",
+"minutes": 50,
+"personnes": 4,
+"ingredients": [
+"2 courgette",
+"1 aubergine",
+"2 poivron",
+"2 oignon rouge",
+"400 g pommes de terre",
+"3 c. à s. huile d'olive",
+"1 c. à c. herbes de Provence"
+],
+"etapes": [
+"Préchauffer à 200 °C.",
+"Couper tous les légumes en morceaux, mélanger avec huile et herbes.",
+"Rôtir 40 min en remuant à mi-cuisson."
+]
+},
+{
+"nom": "Aubergines à la parmigiana",
+"categorie": "Plat",
+"minutes": 75,
+"personnes": 4,
+"ingredients": [
+"2 aubergine",
+"400 g pulpe de tomate",
+"1 mozzarella",
+"50 g parmesan",
+"basilic",
+"1 gousse d'ail",
+"3 c. à s. huile d'olive"
+],
+"etapes": [
+"Griller les aubergines en tranches avec l'huile.",
+"Cuire la tomate avec l'ail 10 min.",
+"Alterner aubergines, tomate, mozzarella et basilic, finir au parmesan.",
+"Cuire 30 min à 180 °C."
+]
+},
+{
+"nom": "Moussaka",
+"categorie": "Plat",
+"minutes": 90,
+"personnes": 6,
+"ingredients": [
+"3 aubergine",
+"500 g bœuf haché",
+"400 g pulpe de tomate",
+"1 oignon",
+"500 ml lait",
+"40 g beurre",
+"40 g farine",
+"1 c. à c. cannelle",
+"50 g parmesan"
+],
+"etapes": [
+"Griller les aubergines en tranches.",
+"Cuire bœuf, oignon, tomate et cannelle 20 min.",
+"Faire une béchamel.",
+"Alterner aubergines et viande, couvrir de béchamel et parmesan, cuire 40 min à 180 °C."
+]
+},
+{
+"nom": "Poivrons farcis",
+"categorie": "Plat",
+"minutes": 60,
+"personnes": 4,
+"ingredients": [
+"4 poivron",
+"300 g bœuf haché",
+"100 g riz",
+"1 oignon",
+"200 g pulpe de tomate",
+"50 g gruyère râpé"
+],
+"etapes": [
+"Cuire le riz à moitié.",
+"Mélanger bœuf, oignon, riz et la moitié de la tomate.",
+"Farcir les poivrons évidés, ajouter le reste de tomate et le fromage.",
+"Cuire 40 min à 180 °C."
+]
+},
+{
+"nom": "Tomates farcies",
+"categorie": "Plat",
+"minutes": 60,
+"personnes": 4,
+"ingredients": [
+"8 tomate",
+"400 g bœuf haché",
+"1 oignon",
+"1 œuf",
+"persil",
+"100 g riz"
+],
+"etapes": [
+"Évider les tomates.",
+"Mélanger bœuf, oignon, œuf, persil et chair de tomate.",
+"Farcir, mettre le riz cru autour avec un peu d'eau.",
+"Cuire 45 min à 180 °C."
+]
+},
+{
+"nom": "Pommes de terre au four sauce ciboulette",
+"categorie": "Plat",
+"minutes": 50,
+"personnes": 4,
+"ingredients": [
+"1 kg pommes de terre",
+"200 ml crème fraîche",
+"ciboulette",
+"2 c. à s. huile",
+"sel"
+],
+"etapes": [
+"Couper les pommes de terre en quartiers, huiler et saler.",
+"Cuire 40 min à 200 °C.",
+"Servir avec la crème mélangée à la ciboulette."
+]
+},
+{
+"nom": "Poulet miel moutarde",
+"categorie": "Plat",
+"minutes": 50,
+"personnes": 4,
+"ingredients": [
+"4 cuisse de poulet",
+"2 c. à s. miel",
+"2 c. à s. moutarde",
+"800 g pommes de terre",
+"sel"
+],
+"etapes": [
+"Mélanger miel et moutarde, en badigeonner le poulet.",
+"Disposer avec les pommes de terre en quartiers.",
+"Cuire 45 min à 200 °C."
+]
+},
+{
+"nom": "Brochettes de poulet au citron",
+"categorie": "Plat",
+"minutes": 30,
+"personnes": 4,
+"ingredients": [
+"600 g poulet",
+"2 citron",
+"1 poivron",
+"1 oignon rouge",
+"3 c. à s. huile d'olive",
+"1 c. à c. herbes de Provence"
+],
+"etapes": [
+"Mariner le poulet en cubes avec citron, huile et herbes.",
+"Enfiler avec poivron et oignon.",
+"Cuire 12 min au four ou à la poêle."
+]
+},
+{
+"nom": "Tajine de légumes aux pois chiches",
+"categorie": "Plat",
+"minutes": 50,
+"personnes": 4,
+"ingredients": [
+"2 carotte",
+"2 courgette",
+"1 patate douce",
+"400 g pois chiches",
+"1 oignon",
+"400 g pulpe de tomate",
+"1 c. à s. ras el hanout",
+"300 g semoule"
+],
+"etapes": [
+"Faire revenir l'oignon avec les épices.",
+"Ajouter légumes, tomate et un verre d'eau, mijoter 30 min.",
+"Ajouter les pois chiches 10 min.",
+"Servir avec la semoule."
+]
+},
+{
+"nom": "Poulet au riz à la tomate",
+"categorie": "Plat",
+"minutes": 35,
+"personnes": 4,
+"ingredients": [
+"500 g poulet",
+"250 g riz",
+"400 g pulpe de tomate",
+"1 oignon",
+"1 poivron",
+"1 cube bouillon",
+"1 c. à c. paprika"
+],
+"etapes": [
+"Dorer poulet, oignon et poivron.",
+"Ajouter riz, tomate, paprika, bouillon et 500 ml d'eau.",
+"Cuire 20 min à couvert."
+]
+},
+{
+"nom": "Galettes de courgettes",
+"categorie": "Plat",
+"minutes": 30,
+"personnes": 4,
+"ingredients": [
+"3 courgette",
+"2 œuf",
+"60 g farine",
+"100 g feta",
+"menthe"
+],
+"etapes": [
+"Râper les courgettes et bien les presser.",
+"Mélanger avec œufs, farine, feta et menthe.",
+"Cuire des petites galettes à la poêle 3 min par face."
+]
+},
+{
+"nom": "Lentilles vertes mijotées",
+"categorie": "Plat",
+"minutes": 40,
+"personnes": 4,
+"ingredients": [
+"300 g lentilles vertes",
+"2 carotte",
+"1 oignon",
+"1 gousse d'ail",
+"thym",
+"laurier",
+"1 cube bouillon"
+],
+"etapes": [
+"Faire revenir oignon et carottes.",
+"Ajouter lentilles, ail, herbes, bouillon et eau à hauteur.",
+"Cuire 30 min."
+]
+},
+{
+"nom": "Pâtes carbonara au saumon fumé",
+"categorie": "Plat",
+"minutes": 20,
+"personnes": 4,
+"ingredients": [
+"400 g pâtes",
+"150 g saumon fumé",
+"3 œuf",
+"50 g parmesan",
+"poivre"
+],
+"etapes": [
+"Cuire les pâtes.",
+"Battre œufs et parmesan.",
+"Hors du feu, mélanger pâtes, œufs et un peu d'eau de cuisson, ajouter le saumon."
+]
+},
+{
+"nom": "Steak haché et purée",
+"categorie": "Plat",
+"minutes": 35,
+"personnes": 4,
+"ingredients": [
+"500 g bœuf haché",
+"1 kg pommes de terre",
+"200 ml lait",
+"40 g beurre",
+"sel",
+"poivre"
+],
+"etapes": [
+"Cuire les pommes de terre et les écraser avec lait et beurre.",
+"Former et cuire les steaks hachés.",
+"Servir ensemble."
+]
+},
+{
+"nom": "Wraps poulet crudités",
+"categorie": "Plat",
+"minutes": 15,
+"personnes": 2,
+"ingredients": [
+"4 tortilla",
+"250 g poulet",
+"1 salade",
+"1 tomate",
+"100 g fromage frais",
+"1 avocat"
+],
+"etapes": [
+"Cuire le poulet en lanières.",
+"Tartiner les tortillas de fromage frais.",
+"Garnir de poulet, salade, tomate et avocat, rouler."
+]
+},
+{
+"nom": "Taboulé",
+"categorie": "Entrée",
+"minutes": 20,
+"personnes": 4,
+"ingredients": [
+"200 g semoule",
+"3 tomate",
+"1 concombre",
+"1 oignon rouge",
+"persil",
+"menthe",
+"2 citron",
+"4 c. à s. huile d'olive"
+],
+"etapes": [
+"Gonfler la semoule avec le jus de citron, l'huile et un peu d'eau.",
+"Ajouter légumes en petits dés et herbes hachées.",
+"Réserver 1 h au frais."
+]
+},
+{
+"nom": "Salade de pâtes",
+"categorie": "Entrée",
+"minutes": 20,
+"personnes": 4,
+"ingredients": [
+"300 g pâtes",
+"1 boîte de thon",
+"3 tomate",
+"100 g maïs",
+"1 poivron",
+"1 mozzarella",
+"3 c. à s. huile d'olive",
+"1 c. à s. vinaigre"
+],
+"etapes": [
+"Cuire les pâtes, les rincer à l'eau froide.",
+"Ajouter le reste coupé en dés.",
+"Assaisonner."
+]
+},
+{
+"nom": "Salade César",
+"categorie": "Entrée",
+"minutes": 25,
+"personnes": 2,
+"ingredients": [
+"1 salade",
+"250 g poulet",
+"50 g parmesan",
+"100 g pain",
+"1 œuf",
+"1 c. à c. moutarde",
+"1 citron",
+"3 c. à s. huile d'olive"
+],
+"etapes": [
+"Dorer le poulet et des croûtons de pain.",
+"Mixer œuf, moutarde, citron, huile et un peu de parmesan.",
+"Mélanger salade, poulet, croûtons et sauce, finir au parmesan."
+]
+},
+{
+"nom": "Salade de lentilles",
+"categorie": "Entrée",
+"minutes": 30,
+"personnes": 4,
+"ingredients": [
+"250 g lentilles vertes",
+"1 échalote",
+"2 carotte",
+"persil",
+"1 c. à s. moutarde",
+"3 c. à s. huile d'olive",
+"1 c. à s. vinaigre"
+],
+"etapes": [
+"Cuire les lentilles 20 min.",
+"Ajouter carottes râpées, échalote et persil.",
+"Assaisonner de vinaigrette moutarde."
+]
+},
+{
+"nom": "Salade de riz",
+"categorie": "Entrée",
+"minutes": 25,
+"personnes": 4,
+"ingredients": [
+"200 g riz",
+"1 boîte de thon",
+"3 tomate",
+"100 g maïs",
+"2 œuf",
+"50 g olives noires",
+"3 c. à s. huile d'olive"
+],
+"etapes": [
+"Cuire le riz et les œufs, laisser refroidir.",
+"Ajouter thon, tomates, maïs et olives.",
+"Assaisonner."
+]
+},
+{
+"nom": "Salade de chèvre chaud",
+"categorie": "Entrée",
+"minutes": 15,
+"personnes": 2,
+"ingredients": [
+"1 salade",
+"150 g chèvre",
+"100 g pain",
+"1 c. à s. miel",
+"30 g noix",
+"1 c. à s. vinaigre"
+],
+"etapes": [
+"Poser le chèvre sur des tranches de pain, ajouter le miel.",
+"Gratiner 5 min.",
+"Servir sur la salade avec noix et vinaigrette."
+]
+},
+{
+"nom": "Carottes râpées",
+"categorie": "Entrée",
+"minutes": 10,
+"personnes": 4,
+"ingredients": [
+"500 g carottes",
+"1 citron",
+"2 c. à s. huile d'olive",
+"persil"
+],
+"etapes": [
+"Râper les carottes.",
+"Assaisonner de citron, huile et persil."
+]
+},
+{
+"nom": "Houmous",
+"categorie": "Entrée",
+"minutes": 10,
+"personnes": 4,
+"ingredients": [
+"400 g pois chiches",
+"2 c. à s. tahini",
+"1 citron",
+"1 gousse d'ail",
+"3 c. à s. huile d'olive",
+"1 c. à c. cumin"
+],
+"etapes": [
+"Mixer tous les ingrédients avec un peu d'eau.",
+"Ajuster sel et citron.",
+"Servir avec un filet d'huile."
+]
+},
+{
+"nom": "Guacamole",
+"categorie": "Entrée",
+"minutes": 10,
+"personnes": 4,
+"ingredients": [
+"3 avocat",
+"1 tomate",
+"1 oignon rouge",
+"1 citron",
+"coriandre",
+"sel"
+],
+"etapes": [
+"Écraser les avocats avec le citron.",
+"Ajouter tomate, oignon et coriandre hachés.",
+"Saler."
+]
+},
+{
+"nom": "Salade caprese",
+"categorie": "Entrée",
+"minutes": 10,
+"personnes": 2,
+"ingredients": [
+"3 tomate",
+"1 mozzarella",
+"basilic",
+"2 c. à s. huile d'olive"
+],
+"etapes": [
+"Alterner tranches de tomate et mozzarella.",
+"Ajouter basilic, huile, sel et poivre."
+]
+},
+{
+"nom": "Œufs mimosa",
+"categorie": "Entrée",
+"minutes": 25,
+"personnes": 4,
+"ingredients": [
+"6 œuf",
+"3 c. à s. mayonnaise",
+"1 c. à c. moutarde",
+"ciboulette"
+],
+"etapes": [
+"Cuire les œufs 10 min, les écaler.",
+"Mélanger les jaunes avec mayonnaise et moutarde.",
+"Garnir les blancs, parsemer de ciboulette."
+]
+},
+{
+"nom": "Bruschetta à la tomate",
+"categorie": "Entrée",
+"minutes": 15,
+"personnes": 4,
+"ingredients": [
+"1 baguette",
+"4 tomate",
+"1 gousse d'ail",
+"basilic",
+"3 c. à s. huile d'olive"
+],
+"etapes": [
+"Griller des tranches de pain, les frotter à l'ail.",
+"Garnir de tomates en dés, basilic et huile."
+]
+},
+{
+"nom": "Velouté poireaux pommes de terre",
+"categorie": "Soupe",
+"minutes": 35,
+"personnes": 4,
+"ingredients": [
+"3 poireau",
+"3 pomme de terre",
+"1 cube bouillon",
+"100 ml crème fraîche",
+"20 g beurre"
+],
+"etapes": [
+"Faire fondre les poireaux au beurre.",
+"Ajouter pommes de terre, bouillon et eau à hauteur, cuire 25 min.",
+"Mixer avec la crème."
+]
+},
+{
+"nom": "Soupe à l'oignon",
+"categorie": "Soupe",
+"minutes": 60,
+"personnes": 4,
+"ingredients": [
+"6 oignon",
+"40 g beurre",
+"1 c. à s. farine",
+"1 l eau",
+"1 cube bouillon",
+"100 g pain",
+"100 g gruyère râpé"
+],
+"etapes": [
+"Caraméliser les oignons au beurre 30 min.",
+"Ajouter farine, eau et bouillon, cuire 20 min.",
+"Servir avec pain et fromage gratinés."
+]
+},
+{
+"nom": "Minestrone",
+"categorie": "Soupe",
+"minutes": 45,
+"personnes": 4,
+"ingredients": [
+"2 carotte",
+"1 courgette",
+"1 poireau",
+"400 g pulpe de tomate",
+"200 g haricots blancs",
+"100 g pâtes",
+"1 l eau",
+"1 cube bouillon",
+"basilic"
+],
+"etapes": [
+"Faire revenir les légumes en dés.",
+"Ajouter tomate, eau et bouillon, cuire 20 min.",
+"Ajouter pâtes et haricots 10 min, finir au basilic."
+]
+},
+{
+"nom": "Gaspacho",
+"categorie": "Soupe",
+"minutes": 15,
+"personnes": 4,
+"ingredients": [
+"6 tomate",
+"1 concombre",
+"1 poivron",
+"1 échalote",
+"1 gousse d'ail",
+"3 c. à s. huile d'olive",
+"1 c. à s. vinaigre"
+],
+"etapes": [
+"Mixer tous les légumes avec huile et vinaigre.",
+"Saler, poivrer.",
+"Servir très frais."
+]
+},
+{
+"nom": "Velouté de champignons",
+"categorie": "Soupe",
+"minutes": 30,
+"personnes": 4,
+"ingredients": [
+"500 g champignons",
+"1 oignon",
+"1 pomme de terre",
+"1 cube bouillon",
+"150 ml crème fraîche"
+],
+"etapes": [
+"Faire revenir oignon et champignons.",
+"Ajouter pomme de terre, bouillon et eau, cuire 20 min.",
+"Mixer avec la crème."
+]
+},
+{
+"nom": "Soupe de légumes",
+"categorie": "Soupe",
+"minutes": 40,
+"personnes": 4,
+"ingredients": [
+"3 carotte",
+"2 pomme de terre",
+"1 poireau",
+"1 courgette",
+"1 oignon",
+"1 cube bouillon"
+],
+"etapes": [
+"Couper les légumes.",
+"Les cuire 30 min dans l'eau avec le bouillon.",
+"Mixer."
+]
+},
+{
+"nom": "Velouté de brocoli",
+"categorie": "Soupe",
+"minutes": 30,
+"personnes": 4,
+"ingredients": [
+"1 brocoli",
+"1 pomme de terre",
+"1 oignon",
+"1 cube bouillon",
+"50 g gruyère râpé"
+],
+"etapes": [
+"Faire revenir l'oignon.",
+"Ajouter brocoli, pomme de terre, bouillon et eau, cuire 20 min.",
+"Mixer avec le fromage."
+]
+},
+{
+"nom": "Velouté patate douce coco",
+"categorie": "Soupe",
+"minutes": 35,
+"personnes": 4,
+"ingredients": [
+"2 patate douce",
+"1 oignon",
+"400 ml lait de coco",
+"1 c. à c. curry",
+"10 g gingembre",
+"1 cube bouillon"
+],
+"etapes": [
+"Faire revenir oignon, gingembre et curry.",
+"Ajouter patates douces, bouillon et eau, cuire 20 min.",
+"Mixer avec le lait de coco."
+]
+},
+{
+"nom": "Soupe de tomates",
+"categorie": "Soupe",
+"minutes": 30,
+"personnes": 4,
+"ingredients": [
+"8 tomate",
+"1 oignon",
+"2 gousse d'ail",
+"1 cube bouillon",
+"basilic",
+"50 ml crème fraîche"
+],
+"etapes": [
+"Faire revenir oignon et ail.",
+"Ajouter tomates et bouillon, cuire 20 min.",
+"Mixer, finir avec crème et basilic."
+]
+},
+{
+"nom": "Soupe de nouilles au poulet",
+"categorie": "Soupe",
+"minutes": 25,
+"personnes": 2,
+"ingredients": [
+"100 g nouilles",
+"200 g poulet",
+"1 carotte",
+"100 g champignons",
+"2 c. à s. sauce soja",
+"10 g gingembre",
+"1 cube bouillon"
+],
+"etapes": [
+"Porter 1 l d'eau à ébullition avec bouillon, soja et gingembre.",
+"Ajouter poulet en lamelles, carotte et champignons, 8 min.",
+"Ajouter les nouilles 3 min."
+]
+},
+{
+"nom": "Fondant au chocolat",
+"categorie": "Dessert",
+"minutes": 35,
+"personnes": 6,
+"ingredients": [
+"200 g chocolat noir",
+"150 g beurre",
+"150 g sucre",
+"4 œuf",
+"50 g farine"
+],
+"etapes": [
+"Fondre chocolat et beurre.",
+"Ajouter sucre, œufs puis farine.",
+"Cuire 20 min à 180 °C, le cœur reste fondant."
+]
+},
+{
+"nom": "Cookies au chocolat",
+"categorie": "Dessert",
+"minutes": 25,
+"personnes": 6,
+"ingredients": [
+"200 g farine",
+"100 g beurre",
+"100 g sucre",
+"1 œuf",
+"150 g chocolat noir",
+"5 g levure chimique"
+],
+"etapes": [
+"Mélanger beurre mou et sucre, ajouter l'œuf.",
+"Ajouter farine, levure et chocolat en morceaux.",
+"Former des boules et cuire 10 min à 180 °C."
+]
+},
+{
+"nom": "Tarte aux pommes",
+"categorie": "Dessert",
+"minutes": 50,
+"personnes": 6,
+"ingredients": [
+"1 pâte brisée",
+"5 pomme",
+"50 g sucre",
+"30 g beurre",
+"1 c. à c. cannelle"
+],
+"etapes": [
+"Préchauffer à 180 °C.",
+"Disposer les pommes en lamelles sur la pâte.",
+"Saupoudrer de sucre et cannelle, ajouter le beurre.",
+"Cuire 35 min."
+]
+},
+{
+"nom": "Clafoutis aux cerises",
+"categorie": "Dessert",
+"minutes": 50,
+"personnes": 6,
+"ingredients": [
+"500 g cerises",
+"4 œuf",
+"100 g sucre",
+"100 g farine",
+"400 ml lait",
+"20 g beurre"
+],
+"etapes": [
+"Préchauffer à 180 °C et beurrer le plat.",
+"Mélanger œufs, sucre, farine puis lait.",
+"Verser sur les cerises et cuire 35 min."
+]
+},
+{
+"nom": "Riz au lait",
+"categorie": "Dessert",
+"minutes": 45,
+"personnes": 4,
+"ingredients": [
+"120 g riz",
+"1 l lait",
+"80 g sucre",
+"1 c. à c. vanille"
+],
+"etapes": [
+"Porter le lait à ébullition avec la vanille.",
+"Ajouter le riz et cuire 35 min à feu très doux en remuant.",
+"Ajouter le sucre à la fin."
+]
+},
+{
+"nom": "Panna cotta aux framboises",
+"categorie": "Dessert",
+"minutes": 20,
+"personnes": 4,
+"ingredients": [
+"500 ml crème fraîche",
+"50 g sucre",
+"4 g gélatine",
+"1 c. à c. vanille",
+"200 g framboises"
+],
+"etapes": [
+"Ramollir la gélatine dans l'eau froide.",
+"Chauffer crème, sucre et vanille, ajouter la gélatine essorée.",
+"Verser en verrines, 4 h au frais, servir avec les framboises."
+]
+},
+{
+"nom": "Tiramisu",
+"categorie": "Dessert",
+"minutes": 30,
+"personnes": 6,
+"ingredients": [
+"250 g mascarpone",
+"3 œuf",
+"80 g sucre",
+"200 g biscuits",
+"300 ml café",
+"2 c. à s. cacao"
+],
+"etapes": [
+"Fouetter jaunes et sucre, ajouter le mascarpone.",
+"Incorporer les blancs montés en neige.",
+"Alterner biscuits trempés dans le café et crème.",
+"6 h au frais, saupoudrer de cacao."
+]
+},
+{
+"nom": "Banana bread",
+"categorie": "Dessert",
+"minutes": 70,
+"personnes": 8,
+"ingredients": [
+"3 banane",
+"250 g farine",
+"100 g sucre",
+"80 g beurre",
+"2 œuf",
+"11 g levure chimique"
+],
+"etapes": [
+"Écraser les bananes.",
+"Ajouter beurre fondu, sucre, œufs, farine et levure.",
+"Cuire 55 min à 170 °C dans un moule à cake."
+]
+},
+{
+"nom": "Muffins au chocolat",
+"categorie": "Dessert",
+"minutes": 35,
+"personnes": 6,
+"ingredients": [
+"250 g farine",
+"100 g sucre",
+"2 œuf",
+"200 ml lait",
+"80 g beurre",
+"100 g chocolat noir",
+"11 g levure chimique"
+],
+"etapes": [
+"Mélanger farine, sucre et levure.",
+"Ajouter œufs, lait, beurre fondu et chocolat.",
+"Remplir les moules et cuire 20 min à 180 °C."
+]
+},
+{
+"nom": "Brownies",
+"categorie": "Dessert",
+"minutes": 40,
+"personnes": 8,
+"ingredients": [
+"200 g chocolat noir",
+"150 g beurre",
+"150 g sucre",
+"3 œuf",
+"80 g farine",
+"50 g noix"
+],
+"etapes": [
+"Fondre chocolat et beurre.",
+"Ajouter sucre, œufs, farine et noix.",
+"Cuire 25 min à 180 °C."
+]
+},
+{
+"nom": "Gaufres",
+"categorie": "Dessert",
+"minutes": 30,
+"personnes": 4,
+"ingredients": [
+"250 g farine",
+"2 œuf",
+"400 ml lait",
+"80 g beurre",
+"30 g sucre",
+"11 g levure chimique"
+],
+"etapes": [
+"Mélanger farine, sucre et levure.",
+"Ajouter œufs, lait et beurre fondu.",
+"Cuire dans le gaufrier chaud."
+]
+},
+{
+"nom": "Pain perdu",
+"categorie": "Dessert",
+"minutes": 15,
+"personnes": 2,
+"ingredients": [
+"200 g pain",
+"2 œuf",
+"200 ml lait",
+"30 g sucre",
+"20 g beurre",
+"1 c. à c. cannelle"
+],
+"etapes": [
+"Battre œufs, lait, sucre et cannelle.",
+"Tremper les tranches de pain.",
+"Dorer au beurre 2 min par face."
+]
+},
+{
+"nom": "Salade de fruits",
+"categorie": "Dessert",
+"minutes": 15,
+"personnes": 4,
+"ingredients": [
+"2 pomme",
+"2 banane",
+"2 orange",
+"200 g fraises",
+"1 citron",
+"1 c. à s. sucre"
+],
+"etapes": [
+"Couper tous les fruits.",
+"Arroser de citron et de sucre.",
+"Réserver au frais."
+]
+},
+{
+"nom": "Compote de pommes",
+"categorie": "Dessert",
+"minutes": 30,
+"personnes": 4,
+"ingredients": [
+"6 pomme",
+"30 g sucre",
+"1 c. à c. cannelle",
+"50 ml eau"
+],
+"etapes": [
+"Couper les pommes.",
+"Cuire 20 min à couvert avec sucre, cannelle et eau.",
+"Écraser ou mixer."
+]
+},
+{
+"nom": "Porridge à la banane",
+"categorie": "Dessert",
+"minutes": 10,
+"personnes": 1,
+"ingredients": [
+"50 g flocons d'avoine",
+"250 ml lait",
+"1 banane",
+"1 c. à s. miel"
+],
+"etapes": [
+"Cuire les flocons dans le lait 5 min en remuant.",
+"Ajouter la banane en rondelles et le miel."
+]
+},
+{
+"nom": "Smoothie banane fraise",
+"categorie": "Dessert",
+"minutes": 5,
+"personnes": 2,
+"ingredients": [
+"2 banane",
+"200 g fraises",
+"200 ml lait",
+"150 g yaourt nature"
+],
+"etapes": [
+"Mixer tous les ingrédients.",
+"Servir bien frais."
+]
+},
+{
+"nom": "Tarte au citron",
+"categorie": "Dessert",
+"minutes": 50,
+"personnes": 6,
+"ingredients": [
+"1 pâte brisée",
+"3 citron",
+"3 œuf",
+"150 g sucre",
+"80 g beurre"
+],
+"etapes": [
+"Cuire la pâte à blanc 15 min à 180 °C.",
+"Chauffer jus et zeste de citron, sucre, œufs et beurre en fouettant jusqu'à épaississement.",
+"Verser sur la pâte, laisser prendre au frais."
+]
+},
+{
+"nom": "Granola maison",
+"categorie": "Dessert",
+"minutes": 35,
+"personnes": 6,
+"ingredients": [
+"250 g flocons d'avoine",
+"80 g amandes",
+"3 c. à s. miel",
+"3 c. à s. huile"
+],
+"etapes": [
+"Mélanger tous les ingrédients.",
+"Étaler sur une plaque et cuire 25 min à 160 °C en remuant.",
+"Laisser refroidir, conserver en bocal."
+]
+}
+]

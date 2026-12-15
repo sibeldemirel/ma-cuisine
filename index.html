@@ -90,6 +90,7 @@ main{padding:18px 0 8px}
 .meta{font-size:13px;color:var(--mute);margin-top:3px}
 .fit{font-size:13px;margin-top:4px}
 .fit b{color:var(--green);font-weight:600}
+.pct{display:inline-block;padding:1px 8px;border-radius:99px;background:linear-gradient(90deg,rgb(126 224 166/.28) var(--p),rgb(255 255 255/.06) var(--p));border:1px solid rgb(126 224 166/.35)}
 .fit span{color:var(--redd)}
 .tag{display:inline-block;font-size:11px;font-weight:700;background:var(--grad);color:#fff;border-radius:99px;padding:1px 7px;margin-inline-start:6px;vertical-align:2px}
 .add{width:44px;height:44px;border-radius:50%;border:1.5px solid var(--red);background:rgb(255 90 31/.08);color:var(--redd);font-size:24px;font-weight:600;line-height:1;display:grid;place-items:center}
@@ -127,6 +128,7 @@ select.field option{background:#18202b}
   </div>
   <div class="blk">
     <h2 id="matchTitle">Recettes possibles</h2>
+    <p class="hint" style="margin:-4px 0 12px">Le % indique la part des ingrédients que tu as déjà. Les recettes où il manque un ingrédient principal (viande, légume, féculent…) passent après celles où il ne manque qu'une épice ou un condiment.</p>
     <div class="list" id="matches"></div>
   </div>
 </section>
@@ -136,6 +138,7 @@ select.field option{background:#18202b}
     <label class="lbl" for="q">Chercher une recette</label>
     <input class="field" id="q" type="search" style="width:100%" placeholder="Nom ou ingrédient : curry, saumon, chocolat…">
     <div class="cats" id="cats"></div>
+    <p class="hint" id="cnt" style="margin:0 0 10px"></p>
     <div class="list" id="all"></div>
   </div>
   <details class="blk glass panel" id="newBox">
@@ -304,57 +307,32 @@ const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&
 /* ---------- ingrédients : rayon + couleur ---------- */
 const RAY=['Fruits & légumes','Viande & poisson','Crèmerie & œufs','Épicerie','Boulangerie','Autres'];
 const INGS=[
-['champignon',0,'#b08968'],['oignon',0,'#e9d8a6'],['oignon rouge',0,'#9d4e7a'],['ail',0,'#efe6d6'],['tomate',0,'#e63946'],['courgette',0,'#5a9a3e'],['aubergine',0,'#5e3a6e'],['poivron',0,'#d62828'],['carotte',0,'#f77f00'],['pomme de terre',0,'#d4a373'],['potiron',0,'#f4a259'],['épinard',0,'#2d6a4f'],['citron',0,'#f6e05e'],['haricot vert',0,'#4c9a2a'],['salade',0,'#7cb342'],['avocat',0,'#6a994e'],['concombre',0,'#90be6d'],['gingembre',0,'#d9a441'],['persil',0,'#40916c'],['basilic',0,'#2f9e44'],['coriandre',0,'#55a630'],['pomme',0,'#c1121f'],['origan',0,'#6b8e23'],
-['poulet',1,'#f4c7a1'],['bœuf haché',1,'#9d2b2b'],['saumon',1,'#fa8072'],['saumon fumé',1,'#ff8c69'],
-['œuf',2,'#ffd166'],['crème fraîche',2,'#fff3e0'],['lait',2,'#f4f1ea'],['beurre',2,'#ffe08a'],['parmesan',2,'#f2d492'],['gruyère râpé',2,'#f5c35b'],['mozzarella',2,'#fdfcf5'],['yaourt nature',2,'#eef0f2'],['feta',2,'#f1f1e6'],
-['pâtes',3,'#f2c66d'],['riz',3,'#f3eee0'],['lentilles corail',3,'#e76f51'],['haricots rouges',3,'#8b1e2d'],['pulpe de tomate',3,'#c1121f'],['concentré de tomate',3,'#a4161a'],['farine',3,'#f3efe6'],['sucre',3,'#faf7f0'],['chocolat noir',3,'#4a2c2a'],['levure chimique',3,'#e8e2d0'],['bouillon',3,'#d4a017'],['curry',3,'#e9b000'],['cumin',3,'#a0522d'],['paprika',3,'#c0392b'],['olives noires',3,'#2b2b2b'],['moutarde',3,'#e0b000'],['nouilles',3,'#f0d080'],['sauce soja',3,'#3b2314'],['tortilla',3,'#e8d3a9'],['gnocchi',3,'#f3e1b6'],['maïs',3,'#f9c74f'],['noix de muscade',3,'#8b5a2b'],['herbes de Provence',3,'#6b8e23'],['lait de coco',3,'#f5efe6'],['thon',3,'#c99a7c'],['vin blanc',3,'#f1e3a0'],['vinaigre',3,'#b5651d'],['cannelle',3,'#a0522d'],
-['pâte brisée',4,'#e6c79c'],['pain',4,'#d4a15f']];
-const STOP=new Set(['de','d','du','des','la','le','les','l','a','à','au','aux','en','boite','pave','blanc','gousse','sachet','pot','morceau']);
-const ADJ=new Set(['fume','rouge','vert','verte','frai','fraiche','nature','rape','noir','noire','arborio','corail','hache','hachee','pulpe','jaune','blanche','entier','demi','ecreme','frais']);
+// [nom, rayon, couleur, poids dans le score : 1 = principal, 0.5 = courant, 0.3 = condiment]
+['champignon',0,'#b08968'],['oignon',0,'#e9d8a6',.5],['oignon rouge',0,'#9d4e7a',.5],['ail',0,'#efe6d6',.3],['échalote',0,'#c08497',.5],['tomate',0,'#e63946'],['courgette',0,'#5a9a3e'],['aubergine',0,'#5e3a6e'],['poivron',0,'#d62828'],['carotte',0,'#f77f00'],['pomme de terre',0,'#d4a373'],['patate douce',0,'#d2691e'],['potiron',0,'#f4a259'],['épinard',0,'#2d6a4f'],['citron',0,'#f6e05e',.5],['haricot vert',0,'#4c9a2a'],['salade',0,'#7cb342'],['avocat',0,'#6a994e'],['concombre',0,'#90be6d'],['navet',0,'#e8d5e0'],['chou-fleur',0,'#f2efe4'],['brocoli',0,'#386641'],['poireau',0,'#a7c957'],['gingembre',0,'#d9a441',.3],['persil',0,'#40916c',.3],['basilic',0,'#2f9e44',.3],['coriandre',0,'#55a630',.3],['menthe',0,'#3fa34d',.3],['aneth',0,'#6a994e',.3],['ciboulette',0,'#4f772d',.3],['thym',0,'#6b8e23',.3],['laurier',0,'#557a46',.3],['origan',0,'#6b8e23',.3],['pomme',0,'#c1121f'],['banane',0,'#ffd60a'],['orange',0,'#ff9f1c'],['fraise',0,'#e63946'],['framboise',0,'#c9184a'],['cerise',0,'#9d0208'],
+['poulet',1,'#f4c7a1'],['dinde',1,'#f0c9a8'],['bœuf',1,'#8b2c2c'],['bœuf haché',1,'#9d2b2b'],['steak',1,'#8b2c2c'],['veau',1,'#e6b8a2'],['saumon',1,'#fa8072'],['saumon fumé',1,'#ff8c69'],['cabillaud',1,'#f1e9e0'],['crevette',1,'#ff8c69'],
+['œuf',2,'#ffd166'],['crème fraîche',2,'#fff3e0'],['lait',2,'#f4f1ea'],['beurre',2,'#ffe08a',.5],['parmesan',2,'#f2d492',.5],['gruyère râpé',2,'#f5c35b'],['mozzarella',2,'#fdfcf5'],['cheddar',2,'#f4a300'],['chèvre',2,'#f7f3e9'],['feta',2,'#f1f1e6'],['ricotta',2,'#fbfaf5'],['mascarpone',2,'#fdf6e3'],['fromage frais',2,'#fbf8f0'],['yaourt nature',2,'#eef0f2'],
+['pâtes',3,'#f2c66d'],['feuilles de lasagne',3,'#f2cc8f'],['riz',3,'#f3eee0'],['semoule',3,'#f2dc9b'],['quinoa',3,'#e9d8a6'],['nouilles',3,'#f0d080'],['gnocchi',3,'#f3e1b6'],['lentilles corail',3,'#e76f51'],['lentilles vertes',3,'#6b705c'],['haricots rouges',3,'#8b1e2d'],['haricots blancs',3,'#efe9dc'],['pois chiches',3,'#d9b26f'],['maïs',3,'#f9c74f'],['thon',3,'#c99a7c'],['lait de coco',3,'#f5efe6'],['pulpe de tomate',3,'#c1121f'],['concentré de tomate',3,'#a4161a',.3],['farine',3,'#f3efe6',.5],['sucre',3,'#faf7f0',.5],['chocolat noir',3,'#4a2c2a'],['cacao',3,'#5c3d2e',.3],['levure chimique',3,'#e8e2d0',.3],['vanille',3,'#3d2b1f',.3],['gélatine',3,'#f5f5f5',.3],['bouillon',3,'#d4a017',.3],['curry',3,'#e9b000',.3],['cumin',3,'#a0522d',.3],['paprika',3,'#c0392b',.3],['curcuma',3,'#e9a400',.3],['ras el hanout',3,'#b5562c',.3],['cannelle',3,'#a0522d',.3],['noix de muscade',3,'#8b5a2b',.3],['herbes de Provence',3,'#6b8e23',.3],['olives',3,'#2b2b2b'],['olives noires',3,'#2b2b2b'],['moutarde',3,'#e0b000',.3],['mayonnaise',3,'#fff1b8',.3],['ketchup',3,'#c1121f',.3],['sauce soja',3,'#3b2314',.3],['vinaigre',3,'#b5651d',.3],['miel',3,'#e09f3e',.5],['pesto',3,'#4f772d'],['tahini',3,'#d6c3a0'],['sésame',3,'#e9dcc9',.3],['cacahuète',3,'#c08552'],['noix',3,'#8b6f47'],['amande',3,'#c8a27a'],['flocons d\'avoine',3,'#e6d5b8'],['biscuits',3,'#e0b97a'],['café',3,'#4b2e1f'],['chapelure',3,'#d4a373',.5],['vin blanc',3,'#f1e3a0',.5],['vin rouge',3,'#6a040f'],['tortilla',3,'#e8d3a9'],
+['pâte brisée',4,'#e6c79c'],['pâte feuilletée',4,'#e9c46a'],['pâte à pizza',4,'#e9c46a'],['pain de mie',4,'#f3e1c0'],['pain',4,'#d4a15f'],['baguette',4,'#d4a15f']];
+const STOP=new Set(['de','d','du','des','la','le','les','l','a','à','au','aux','en','boite','pave','blanc','gousse','sachet','pot','morceau','cuisse','filet','escalope','dos','tranche','feuille']);
+const ADJ=new Set(['fume','rouge','vert','verte','frai','fraiche','nature','rape','noir','noire','arborio','basmati','cerise','complet','grec','liquide','epaisse','surgele','sec','moulu','poudre','entiere','arborio','corail','hache','hachee','pulpe','jaune','blanche','entier','demi','ecreme','frais']);
 const norm=s=>String(s).toLowerCase().replace(/œ/g,'oe').normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/[^a-z' ]/g,' ');
-const W=s=>norm(s).split(/[\s']+/).filter(w=>w&&!STOP.has(w)).map(w=>w.length>3?w.replace(/[sx]$/,''):w);
-const match=(pw,rw)=>pw.length>0&&pw.every(w=>rw.includes(w))&&rw.every(w=>pw.includes(w)||ADJ.has(w));
-const DICT=INGS.map(d=>({w:W(d[0]),r:d[1],c:d[2]}));
+// synonymes : ce que tu tapes -> le nom utilisé dans les recettes
+const SYNP={'patate':'pomme de terre','pdt':'pomme de terre','steak hache':'boeuf hache','viande hachee':'boeuf hache','viande':'boeuf','emmental':'gruyere rape','comte':'gruyere rape','fromage rape':'gruyere rape','rape':'gruyere rape','creme':'creme fraiche','yaourt':'yaourt nature','pate a tarte':'pate brisee','tomate concassee':'pulpe de tomate','sauce tomate':'pulpe de tomate','coulis de tomate':'pulpe de tomate','pain burger':'pain','mie':'pain de mie','oeuf frai':'oeuf','gambas':'crevette','poisson blanc':'cabillaud','colin':'cabillaud','merlu':'cabillaud','lasagne':'feuille de lasagne'};
+const SYNW={spaghetti:'pate',penne:'pate',tagliatelle:'pate',coquillette:'pate',fusilli:'pate',macaroni:'pate',linguine:'pate',farfalle:'pate',rigatoni:'pate',vermicelle:'nouille',baguette:'pain'};
+const W0=s=>norm(s).split(/[\s']+/).map(w=>w.length>3?w.replace(/[sx]$/,''):w).filter(w=>w&&!STOP.has(w));
+const W=s=>{let w=W0(s);const ph=w.join(' ');if(SYNP[ph])w=W0(SYNP[ph]);return w.map(x=>SYNW[x]||x)};
+const match=(pw,rw)=>{if(!pw.length)return false;const core=pw.filter(w=>!ADJ.has(w));const p=core.length?core:pw;return p.every(w=>rw.includes(w))&&rw.every(w=>pw.includes(w)||ADJ.has(w))};
+const DICT=INGS.map(d=>({w:W(d[0]),r:d[1],c:d[2],k:d[3]||1}));
 const STAPLES=[['sel'],['poivre'],['eau'],['huile'],['huile','olive']];
-const look=w=>DICT.find(d=>match(d.w,w))||DICT.find(d=>d.w[0]===w[0])||{r:5,c:'#b9b2ab'};
+const look=w=>DICT.find(d=>match(d.w,w))||DICT.find(d=>d.w[0]===w[0])||{r:5,c:'#b9b2ab',k:1};
 const mk=(q,u,n)=>{const w=W(n);return{q,u:u||'',n,w,st:STAPLES.some(s=>s.join()===w.join()),d:look(w)}};
 const RX=/^([\d.,]+)?\s*(?:(kg|g|ml|cl|l|c\. à s\.|c\. à c\.|pincée)\s+)?(.+)$/;
 const parse=s=>{const m=s.trim().match(RX);return mk(m[1]?parseFloat(m[1].replace(',','.')):null,m[2],m[3])};
 
 /* ---------- recettes ---------- */
-const RAW=[
-['Pâtes crème & champignons','Plat',25,4,'400 g pâtes;250 g champignons;200 ml crème fraîche;1 oignon;1 gousse d\'ail;50 g parmesan;sel;poivre',['Cuire les pâtes dans l\'eau bouillante salée.','Faire revenir l\'oignon et l\'ail émincés, puis les champignons tranchés 8 min.','Verser la crème, saler, poivrer et laisser réduire 3 min.','Mélanger avec les pâtes égouttées et parsemer de parmesan.']],
-['Omelette aux champignons','Plat',15,2,'4 œuf;150 g champignons;1 c. à s. beurre;30 g gruyère râpé;sel;poivre',['Faire dorer les champignons au beurre 5 min.','Battre les œufs avec sel et poivre.','Verser sur les champignons, cuire à feu moyen.','Ajouter le fromage, plier l\'omelette et servir.']],
-['Poulet curry coco','Plat',35,4,'600 g blanc de poulet;400 ml lait de coco;1 oignon;2 gousse d\'ail;10 g gingembre;1 c. à s. curry;250 g riz;coriandre;1 c. à s. huile',['Lancer la cuisson du riz.','Dorer le poulet en morceaux dans l\'huile, réserver.','Faire revenir oignon, ail et gingembre, ajouter le curry 1 min.','Verser le lait de coco, remettre le poulet et mijoter 15 min.','Servir avec le riz et la coriandre.']],
-['Chili con carne','Plat',45,4,'500 g bœuf haché;400 g haricots rouges;400 g pulpe de tomate;1 oignon;1 poivron rouge;2 gousse d\'ail;1 c. à c. cumin;1 c. à c. paprika;250 g riz;sel',['Faire revenir oignon, ail et poivron en dés.','Ajouter le bœuf et le dorer.','Ajouter épices, tomate et haricots égouttés, mijoter 25 min.','Servir avec du riz.']],
-['Ratatouille','Plat',60,4,'2 courgette;1 aubergine;2 poivron;4 tomate;1 oignon;2 gousse d\'ail;3 c. à s. huile d\'olive;1 c. à c. herbes de Provence;sel;poivre',['Couper tous les légumes en dés.','Faire revenir oignon et poivrons, puis aubergine et courgettes.','Ajouter tomates, ail et herbes.','Mijoter 40 min à couvert, assaisonner.']],
-['Quiche saumon épinards','Plat',50,6,'1 pâte brisée;200 g saumon fumé;200 g épinards;3 œuf;200 ml crème fraîche;100 ml lait;50 g gruyère râpé;poivre',['Préchauffer le four à 180 °C et foncer le moule.','Faire tomber les épinards 3 min à la poêle.','Battre œufs, crème, lait et poivre.','Répartir épinards et saumon, verser l\'appareil, parsemer de fromage.','Cuire 35 min.']],
-['Gratin dauphinois','Plat',75,4,'1 kg pommes de terre;300 ml crème fraîche;300 ml lait;2 gousse d\'ail;1 pincée noix de muscade;20 g beurre;sel;poivre',['Préchauffer le four à 160 °C, frotter le plat à l\'ail et le beurrer.','Éplucher et trancher finement les pommes de terre.','Chauffer lait, crème, ail, muscade, sel et poivre.','Disposer les pommes de terre, couvrir du mélange.','Cuire 1 h jusqu\'à ce que ce soit doré.']],
-['Risotto aux champignons','Plat',35,4,'300 g riz arborio;250 g champignons;1 oignon;1 l bouillon;100 ml vin blanc;50 g parmesan;30 g beurre',['Chauffer le bouillon.','Faire revenir l\'oignon, ajouter le riz jusqu\'à ce qu\'il soit nacré.','Déglacer au vin blanc.','Ajouter le bouillon louche par louche pendant 18 min, avec les champignons à mi-cuisson.','Hors du feu, ajouter beurre et parmesan.']],
-['Velouté de potiron','Soupe',40,4,'1 kg potiron;1 oignon;2 pomme de terre;1 cube bouillon;100 ml crème fraîche;sel;poivre',['Éplucher et couper potiron et pommes de terre.','Faire revenir l\'oignon, ajouter les légumes.','Couvrir d\'eau avec le bouillon, cuire 25 min.','Mixer avec la crème, assaisonner.']],
-['Salade niçoise','Entrée',25,4,'4 tomate;300 g haricots verts;4 œuf;1 boîte de thon;4 pomme de terre;50 g olives noires;1 salade;3 c. à s. huile d\'olive;1 c. à s. vinaigre',['Cuire les œufs 9 min, les pommes de terre et les haricots dans l\'eau salée.','Laisser refroidir, couper le tout.','Disposer sur la salade avec tomates, thon et olives.','Arroser d\'huile et de vinaigre.']],
-['Pâtes bolognaise','Plat',45,4,'400 g pâtes;400 g bœuf haché;400 g pulpe de tomate;1 oignon;1 carotte;2 gousse d\'ail;1 c. à s. concentré de tomate;50 g parmesan;sel;poivre',['Faire revenir oignon, carotte et ail hachés.','Ajouter le bœuf et le dorer.','Ajouter concentré et pulpe de tomate, mijoter 25 min.','Servir sur les pâtes avec le parmesan.']],
-['Saumon au four & riz citronné','Plat',25,2,'2 pavé de saumon;1 citron;150 g riz;1 c. à s. huile d\'olive;persil;sel;poivre',['Préchauffer le four à 200 °C et cuire le riz.','Poser le saumon sur une plaque, arroser d\'huile et de jus de citron.','Cuire 12 min.','Servir avec le riz, le zeste et le persil.']],
-['Shakshuka','Plat',30,2,'4 œuf;400 g pulpe de tomate;1 poivron rouge;1 oignon;2 gousse d\'ail;1 c. à c. cumin;1 c. à c. paprika;coriandre',['Faire revenir oignon, poivron et ail.','Ajouter épices et tomate, mijoter 10 min.','Creuser 4 puits, y casser les œufs.','Couvrir et cuire 6 min, parsemer de coriandre.']],
-['Dahl de lentilles corail','Plat',30,4,'250 g lentilles corail;400 ml lait de coco;400 g pulpe de tomate;1 oignon;2 gousse d\'ail;10 g gingembre;1 c. à s. curry;200 g riz',['Faire revenir oignon, ail et gingembre, ajouter le curry.','Ajouter lentilles rincées, tomate, lait de coco et 300 ml d\'eau.','Mijoter 20 min en remuant.','Servir avec le riz.']],
-['Tarte tomate moutarde','Plat',45,4,'1 pâte brisée;5 tomate;3 c. à s. moutarde;80 g gruyère râpé;1 c. à c. herbes de Provence;1 c. à s. huile d\'olive',['Préchauffer le four à 200 °C, étaler la pâte dans le moule.','Badigeonner de moutarde, parsemer de fromage.','Disposer les tomates en rondelles, herbes et huile.','Cuire 30 min.']],
-['Crêpes','Dessert',30,4,'250 g farine;4 œuf;500 ml lait;50 g beurre;1 c. à s. sucre;1 pincée sel',['Mélanger farine, sucre et sel, ajouter les œufs.','Verser le lait petit à petit en fouettant.','Ajouter le beurre fondu, laisser reposer 30 min si possible.','Cuire dans une poêle chaude légèrement beurrée.']],
-['Gâteau au yaourt','Dessert',45,6,'125 g yaourt nature;250 g farine;150 g sucre;3 œuf;80 ml huile;11 g levure chimique',['Préchauffer le four à 180 °C.','Mélanger yaourt, sucre et œufs.','Ajouter farine, levure puis huile.','Verser dans un moule beurré et cuire 30 min.']],
-['Hachis parmentier','Plat',60,4,'1 kg pommes de terre;500 g bœuf haché;1 oignon;200 ml lait;40 g beurre;60 g gruyère râpé;sel;poivre',['Cuire les pommes de terre et les écraser en purée avec lait et beurre.','Faire revenir l\'oignon et le bœuf, assaisonner.','Mettre la viande dans un plat, couvrir de purée et de fromage.','Gratiner 20 min à 200 °C.']],
-['Poulet rôti & pommes de terre','Plat',75,4,'1 poulet;800 g pommes de terre;4 gousse d\'ail;1 citron;2 c. à s. huile d\'olive;1 c. à c. herbes de Provence;sel;poivre',['Préchauffer le four à 210 °C.','Glisser le citron coupé dans le poulet, l\'huiler et l\'assaisonner.','Entourer de pommes de terre en quartiers et d\'ail en chemise.','Rôtir 1 h en arrosant de temps en temps.']],
-['Wok de nouilles au poulet','Plat',25,2,'150 g nouilles;250 g blanc de poulet;1 carotte;1 poivron;100 g champignons;3 c. à s. sauce soja;1 gousse d\'ail;10 g gingembre;1 c. à s. huile',['Cuire les nouilles selon le paquet.','Saisir le poulet en lamelles dans l\'huile très chaude.','Ajouter les légumes en lanières, ail et gingembre, 5 min.','Ajouter nouilles et sauce soja, mélanger 2 min.']],
-['Fajitas au poulet','Plat',30,4,'8 tortilla;500 g blanc de poulet;2 poivron;1 oignon;1 avocat;100 ml crème fraîche;1 c. à c. paprika;1 c. à c. cumin;1 citron',['Couper poulet, poivrons et oignon en lanières.','Saisir le poulet avec les épices, ajouter les légumes 6 min.','Écraser l\'avocat avec le jus de citron.','Garnir les tortillas chaudes de poulet, avocat et crème.']],
-['Gnocchis tomate mozzarella','Plat',20,2,'500 g gnocchis;400 g pulpe de tomate;1 mozzarella;1 gousse d\'ail;basilic;1 c. à s. huile d\'olive',['Faire revenir l\'ail dans l\'huile, ajouter la tomate 8 min.','Dorer les gnocchis à la poêle ou les cuire à l\'eau.','Mélanger avec la sauce, ajouter la mozzarella en morceaux.','Gratiner 5 min sous le gril, finir au basilic.']],
-['Velouté de carottes','Soupe',35,4,'800 g carottes;1 oignon;1 pomme de terre;1 cube bouillon;100 ml lait de coco;1 c. à c. cumin',['Éplucher et couper carottes et pomme de terre.','Faire revenir l\'oignon avec le cumin.','Ajouter légumes, bouillon et eau à hauteur, cuire 25 min.','Mixer avec le lait de coco.']],
-['Mousse au chocolat','Dessert',20,4,'200 g chocolat noir;6 œuf;20 g sucre;1 pincée sel',['Faire fondre le chocolat au bain-marie.','Séparer les blancs des jaunes, mélanger les jaunes au chocolat tiédi.','Monter les blancs en neige avec le sel, ajouter le sucre.','Incorporer délicatement, réserver 3 h au frais.']],
-['Pancakes','Dessert',20,4,'250 g farine;2 œuf;300 ml lait;30 g sucre;11 g levure chimique;30 g beurre',['Mélanger farine, sucre et levure.','Ajouter œufs, lait puis beurre fondu.','Cuire de petites louches dans une poêle chaude, 1 à 2 min par face.']],
-['Riz sauté aux œufs','Plat',20,2,'250 g riz;3 œuf;1 carotte;100 g maïs;1 oignon;2 c. à s. sauce soja;1 c. à s. huile',['Cuire le riz (idéalement la veille).','Faire sauter oignon et carotte en dés dans l\'huile.','Ajouter le riz, le maïs, puis les œufs battus en remuant.','Assaisonner à la sauce soja.']],
-['Courgettes farcies','Plat',55,4,'4 courgette;400 g bœuf haché;1 oignon;1 gousse d\'ail;1 œuf;50 g gruyère râpé;persil;sel;poivre',['Préchauffer le four à 190 °C, couper les courgettes en deux et les évider.','Faire revenir oignon, ail, chair de courgette et bœuf.','Hors du feu, ajouter œuf et persil.','Farcir, parsemer de fromage et cuire 30 min.']],
-['Salade grecque','Entrée',15,4,'4 tomate;1 concombre;200 g feta;1 oignon rouge;50 g olives noires;3 c. à s. huile d\'olive;1 c. à c. origan',['Couper tomates, concombre et oignon.','Ajouter olives et feta en cubes.','Assaisonner d\'huile et d\'origan.']],
-['Soupe de lentilles corail','Soupe',35,4,'200 g lentilles corail;1 oignon;1 carotte;1 pomme de terre;1 c. à s. concentré de tomate;1 c. à c. cumin;1 c. à c. paprika;1 citron;1 l eau',['Faire revenir oignon et carotte, ajouter concentré et épices.','Ajouter lentilles, pomme de terre et eau.','Cuire 25 min puis mixer.','Servir avec un filet de citron.']],
-['Crumble aux pommes','Dessert',45,6,'6 pomme;150 g farine;100 g sucre;100 g beurre;1 c. à c. cannelle',['Préchauffer le four à 180 °C.','Couper les pommes en dés dans un plat, saupoudrer de cannelle.','Sabler farine, sucre et beurre du bout des doigts.','Couvrir les pommes et cuire 35 min.']]];
+/* recettes : chargées depuis recipes.json (ta base de recettes) */
 const toR=(id,n,c,t,p,ing,s,ai)=>({id,n,c,t,p,ing,s,ai:!!ai});
-const BASE=RAW.map((r,i)=>toR('b'+i,r[0],r[1],r[2],r[3],r[4].split(';').map(parse),r[5]));
+let BASE=[],dbState='load';
 
 /* ---------- état ---------- */
 const K='ma-cuisine-v1';
@@ -385,8 +363,16 @@ const plate=r=>{const cs=r.ing.filter(x=>!x.st).map(x=>x.d.c).slice(0,5);
   const P=[[50,42,15],[35,58,12],[63,60,13],[48,64,8],[62,40,9]];
   return`<svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="47" fill="none" stroke="#ff5a1f" stroke-opacity=".55" stroke-width="1.5"/><circle cx="50" cy="50" r="42" fill="#232c39" stroke="#ffffff22"/><circle cx="50" cy="50" r="32" fill="#2b3545"/>${cs.map((c,i)=>`<circle cx="${P[i][0]}" cy="${P[i][1]}" r="${P[i][2]}" fill="${esc(c)}" stroke="#0000001a"/>`).join('')}</svg>`};
 const card=(r,info)=>`<div class="card" data-id="${esc(r.id)}" role="button" tabindex="0">${plate(r)}<div><h3>${esc(r.n)}${r.ai?'<span class="tag">Perso</span>':''}</h3><div class="meta">${esc(r.c)} · ${esc(r.t)} min · ${esc(r.p)} pers.</div>${info||''}</div><button class="add${S.cart[r.id]?' in':''}" data-add="${esc(r.id)}" aria-label="${S.cart[r.id]?'Retirer de':'Ajouter à'} la liste de courses">${S.cart[r.id]?'✓':'+'}</button></div>`;
-const fitInfo=r=>{const pw=pW();const need=r.ing.filter(x=>!x.st);const miss=need.filter(x=>!has(x,pw));
-  return{n:need.length-miss.length,of:need.length,miss,html:`<div class="fit"><b>${need.length-miss.length}/${need.length} au frigo</b>${miss.length?` · <span>manque : ${esc(miss.slice(0,3).map(x=>x.n).join(', '))}${miss.length>3?'…':''}</span>`:' · <b>tu as tout !</b>'}</div>`}};
+// score : part des ingrédients de la recette que tu as, pondérée (un condiment compte moins qu'un ingrédient principal)
+const score=r=>{const pw=pW();const need=r.ing.filter(x=>!x.st);let tot=0,got=0,main=0;const miss=[];
+  for(const x of need){const k=x.d.k;tot+=k;if(has(x,pw)){got+=k;if(k>=1)main++}else miss.push(x)}
+  miss.sort((a,b)=>b.d.k-a.d.k);
+  return{pct:tot?Math.round(got/tot*100):0,main,miss,missMain:miss.filter(x=>x.d.k>=1).length,n:need.length-miss.length,of:need.length}};
+const fitInfo=r=>{const s=score(r);
+  s.html=`<div class="fit"><b class="pct" style="--p:${s.pct}%">${s.pct} %</b>${s.miss.length?` · <span>manque : ${esc(s.miss.slice(0,3).map(x=>x.n).join(', '))}${s.miss.length>3?'…':''}</span>`:' · <b>tu as tout !</b>'}</div>`;return s};
+// classement : % d'ingrédients que tu as, moins une pénalité par ingrédient principal manquant
+const rank=f=>f.pct-10*f.missMain;
+const bestOrder=(a,b)=>rank(b.f)-rank(a.f)||b.f.pct-a.f.pct||b.f.main-a.f.main;
 
 const SUG=['œufs','tomates','oignon','pâtes','riz','poulet','crème fraîche','gruyère râpé','lait','pommes de terre','carottes','champignons','courgettes','bœuf haché','lentilles corail','citron','farine','beurre'];
 function rFrigo(){
@@ -394,7 +380,8 @@ function rFrigo(){
   const pw=pW();
   $('#sugg').innerHTML=SUG.filter(s=>!pw.some(p=>p.join()===W(s).join())).slice(0,10).map(s=>`<button class="chip sug" data-sug="${esc(s)}">+ ${esc(s)}</button>`).join('');
   if(document.activeElement!==$('#avoid'))$('#avoid').value=S.avoid;
-  const res=all().filter(ok).map(r=>({r,f:fitInfo(r)})).filter(o=>o.f.n>0).sort((a,b)=>b.f.n/b.f.of-a.f.n/a.f.of||a.f.miss.length-b.f.miss.length);
+  const res=all().filter(ok).map(r=>({r,f:fitInfo(r)})).filter(o=>o.f.main>0).sort(bestOrder);
+  if(dbState!=='ok'){$('#matchTitle').textContent='Recettes possibles';$('#matches').innerHTML=`<div class="empty">${dbState==='err'?'Impossible de charger la base de recettes. Vérifie ta connexion puis recharge l\'appli.':'Chargement des recettes…'}</div>`;return}
   $('#matchTitle').textContent=S.pantry.length?`${res.length} recette${res.length>1?'s':''} possible${res.length>1?'s':''}`:'Recettes possibles';
   $('#matches').innerHTML=!S.pantry.length?'<div class="empty">Ajoute quelques ingrédients ci-dessus, les recettes les plus faisables s\'affichent ici.</div>':res.length?res.slice(0,30).map(o=>card(o.r,o.f.html)).join(''):'<div class="empty">Aucune recette ne correspond encore. Ajoute d\'autres ingrédients ou ajoute tes propres recettes.</div>';
 }
@@ -411,7 +398,9 @@ function rRec(){
   const q=W($('#q').value);
   const l=all().filter(ok).filter(r=>cat==='tout'||(cat==='rapide'?r.t<=25:cat==='entree'?r.c!=='Plat'&&r.c!=='Dessert':cat==='mes'?r.ai:r.c===cat))
     .filter(r=>!q.length||q.every(w=>W(r.n).some(x=>x.startsWith(w))||r.ing.some(x=>x.w.some(y=>y.startsWith(w)))));
-  $('#all').innerHTML=l.length?l.map(r=>card(r,S.pantry.length?fitInfo(r).html:'')).join(''):`<div class="empty">${cat==='mes'?'Les recettes que tu ajoutes toi-même apparaissent ici. Utilise « Ajouter ma propre recette » plus bas.':'Aucune recette trouvée.'}</div>`;
+  let L=l.map(r=>({r,f:S.pantry.length?fitInfo(r):null}));if(S.pantry.length)L.sort(bestOrder);
+  $('#cnt').textContent=dbState==='ok'?L.length+' recette'+(L.length>1?'s':'')+(S.pantry.length?', de la plus proche de ton frigo à la moins proche':''):'';
+  $('#all').innerHTML=L.length?L.map(o=>card(o.r,o.f?o.f.html:'')).join(''):`<div class="empty">${cat==='mes'?'Les recettes que tu ajoutes toi-même apparaissent ici. Utilise « Ajouter ma propre recette » plus bas.':'Aucune recette trouvée.'}</div>`;
 }
 const norUnit=(q,u)=>u==='kg'?[q*1000,'g']:u==='cl'?[q*10,'ml']:u==='l'?[q*1000,'ml']:[q,u];
 function shopItems(){
@@ -499,6 +488,9 @@ function route(){const v=(location.hash||'#frigo').slice(1);const k=HEAD[v]?v:'f
   document.querySelectorAll('nav a').forEach(a=>{if(a.dataset.v===k)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});
   $('#ttl').textContent=HEAD[k][0];$('#sub').textContent=HEAD[k][1];window.scrollTo(0,0)}
 addEventListener('hashchange',route);route();renderAll();
+fetch('recipes.json').then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{
+  BASE=d.map((r,i)=>toR('b'+i,String(r.nom),String(r.categorie),+r.minutes||30,+r.personnes||4,(r.ingredients||[]).map(String).map(parse),(r.etapes||[]).map(String)));
+  dbState='ok';renderAll()}).catch(()=>{dbState='err';renderAll()});
 
 /* ---------- mes recettes ---------- */
 $('#newR').addEventListener('submit',e=>{e.preventDefault();
@@ -536,6 +528,8 @@ const TOOLS={
   ajouter_article(a){const t=String(a.texte||'').trim();if(!t)return'article vide';S.manual.push({id:String(Date.now())+Math.random().toString(36).slice(2,5),t});return'✓ '+t+' ajouté aux courses'},
   ajouter_frigo(a){const l=(Array.isArray(a.ingredients)?a.ingredients:[a.ingredients]).map(String).map(s=>s.trim()).filter(Boolean);const add=l.filter(s=>!S.pantry.some(p=>W(p).join()===W(s).join()));S.pantry.push(...add);return add.length?'✓ Au frigo : '+add.join(', '):'déjà au frigo'},
   retirer_frigo(a){const l=(Array.isArray(a.ingredients)?a.ingredients:[a.ingredients]).map(s=>W(s).join());const before=S.pantry.length;S.pantry=S.pantry.filter(p=>!l.includes(W(p).join()));return before>S.pantry.length?'✓ Retiré du frigo : '+(before-S.pantry.length)+' ingrédient(s)':'rien à retirer'},
+  chercher_recettes(a){const q=W(String(a.texte||''));const l=all().filter(ok).filter(r=>!q.length||q.every(w=>W(r.n).some(x=>x.startsWith(w))||r.ing.some(x=>x.w.some(y=>y.startsWith(w))))).map(r=>({r,f:score(r)})).sort(bestOrder).slice(0,12);
+    return{read:'Recherche « '+a.texte+' » : '+(l.length?l.map(o=>o.r.id+' : '+o.r.n+', '+o.r.c+', '+o.r.t+' min, '+o.f.pct+' %').join(' ; '):'aucun résultat')}},
   voir_recette(a){const r=byId(String(a.id||''));if(!r)return null;return{read:r.id+' : '+r.n+' ('+r.c+', '+r.t+' min, '+r.p+' pers.)\nIngrédients : '+r.ing.map(x=>(x.q!=null?x.q+' ':'')+(x.u?x.u+' ':'')+x.n).join(', ')+'\nÉtapes : '+r.s.join(' / ')}},
   creer_recette(a){const ing=(Array.isArray(a.ingredients)?a.ingredients:[]).map(s=>parse(String(s))).filter(x=>x.n);if(!ing.length)return'recette sans ingrédients, non créée';
     const r={id:'u'+Date.now(),n:String(a.nom||'Recette du Chef').slice(0,80),c:['Plat','Entrée','Soupe','Dessert'].includes(a.categorie)?a.categorie:'Plat',t:Math.max(1,parseInt(a.minutes)||30),p:Math.max(1,parseInt(a.personnes)||4),ing:ing.map(x=>({q:x.q,u:x.u,n:x.n})),s:(Array.isArray(a.etapes)?a.etapes:[]).map(String)};
@@ -545,15 +539,14 @@ const TOOLS={
 
 function context(){
   const pw=pW();
-  const rec=all().filter(ok).map(r=>{const need=r.ing.filter(x=>!x.st),n=need.filter(x=>has(x,pw)).length;return{r,n,of:need.length}})
-    .sort((a,b)=>b.n/b.of-a.n/a.of);
+  const rec=all().filter(ok).map(r=>({r,f:score(r)})).sort(bestOrder).slice(0,40);
   const cart=Object.entries(S.cart).map(([id,p])=>{const r=byId(id);return r?r.n+' ('+id+', '+p+' pers.)':''}).filter(Boolean);
   return 'ÉTAT ACTUEL DE L\'APPLI\n'+
   'Frigo : '+(S.pantry.join(', ')||'vide')+' (+ sel, poivre, huile, eau toujours dispo)\n'+
   'Ne mange pas : '+(S.avoid||'rien')+'\n'+
   'Liste de courses : '+(cart.join(' ; ')||'aucune recette')+(S.manual.length?' ; articles : '+S.manual.map(m=>m.t).join(', '):'')+'\n'+
-  'Recettes disponibles (id : nom, type, durée, ingrédients déjà au frigo) :\n'+
-  rec.map(o=>o.r.id+' : '+o.r.n+', '+o.r.c+', '+o.r.t+' min, '+o.n+'/'+o.of).join('\n');
+  'La base contient '+all().filter(ok).length+' recettes. Les 40 plus proches du frigo (id : nom, type, durée, % des ingrédients déjà au frigo) :\n'+
+  rec.map(o=>o.r.id+' : '+o.r.n+', '+o.r.c+', '+o.r.t+' min, '+o.f.pct+' %').join('\n');
 }
 const SYS=`Tu es « Chef », l'assistant cuisine de l'appli Ma cuisine. Tu parles français, tu tutoies, tu es chaleureux et concis (3 phrases maximum, sauf pour présenter une recette).
 Tu agis sur l'appli grâce à des outils. Tu réponds TOUJOURS par un seul objet JSON, sans texte autour :
@@ -565,9 +558,10 @@ Outils possibles dans "actions" :
 {"outil":"ajouter_frigo","ingredients":["riz","œufs"]}
 {"outil":"retirer_frigo","ingredients":["riz"]}
 {"outil":"voir_recette","id":"b3"}   (tu reçois alors le détail et tu réponds de nouveau)
+{"outil":"chercher_recettes","texte":"saumon"}   (cherche dans toute la base par nom ou ingrédient ; tu reçois les résultats et tu réponds de nouveau)
 {"outil":"creer_recette","nom":"...","categorie":"Plat","minutes":30,"personnes":4,"ingredients":["200 g riz","2 oignon","sel"],"etapes":["...","..."]}
 Règles :
-- N'utilise que des id présents dans la liste des recettes disponibles.
+- N'utilise que des id présents dans la liste ci-dessous ou trouvés avec chercher_recettes. Si on te demande un type de plat absent de la liste, utilise chercher_recettes avant d'en créer une.
 - Propose d'abord les recettes existantes, en privilégiant celles dont les ingrédients sont déjà au frigo. Crée une recette seulement si aucune ne convient ou si on te le demande. Une recette que tu crées apparaît toute seule en carte.
 - Ne propose jamais un ingrédient de la liste « Ne mange pas ».
 - N'ajoute ou ne retire quelque chose de la liste de courses ou du frigo que si l'utilisatrice le demande clairement (« ajoute », « mets dans ma liste », « j'ai acheté », « fais-moi le menu et la liste »).
